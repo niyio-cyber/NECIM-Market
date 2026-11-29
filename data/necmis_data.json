@@ -1,25 +1,25 @@
 {
-  "generated": "2026-11-28T18:37:23.511872Z",
+  "generated": "2026-11-29T18:55:56.602736Z",
   "summary": {
-    "total_opportunities": 1165,
+    "total_opportunities": 1172,
     "total_value_low": 10119560641,
     "total_value_high": 14503131073,
     "forward_pipeline": 5815634470.0,
     "forward_pipeline_display": "$5.8B",
     "pipeline_yoy_pct": -39.9,
     "by_state": {
-      "VT": 41,
-      "NH": 3,
-      "ME": 169,
-      "MA": 600,
+      "VT": 42,
+      "NH": 10,
+      "ME": 170,
+      "MA": 599,
       "NY": 1,
       "RI": 7,
       "CT": 341,
       "PA": 8
     },
     "by_category": {
-      "dot_letting": 1165,
-      "news": 5,
+      "dot_letting": 1172,
+      "news": 6,
       "funding": 0
     },
     "pipeline_analysis": {
@@ -42,7 +42,7 @@
           "value": 5668046584
         },
         "Pavement": {
-          "count": 696,
+          "count": 703,
           "value": 3070042217
         },
         "Safety": {
@@ -122,7 +122,7 @@
           "value": 0
         },
         "NH": {
-          "count": 1,
+          "count": 8,
           "value": 0
         },
         "ME": {
@@ -175,7 +175,7 @@
             "value": 0
           },
           "Pavement": {
-            "count": 1,
+            "count": 8,
             "value": 0
           },
           "Safety": {
@@ -16118,6 +16118,139 @@
       ]
     },
     {
+      "id": "995f7754c91d",
+      "state": "NH",
+      "project_id": "RFP 13-27",
+      "description": "Concord Bids: Contractor Services3 BidsB12-27 Pavement Crack SealingThe Purchasing Division, 311 N. State Street, Concord, New Hampshire 03301, will receive sealed Bids for: B12-27, 2027 PAVEMENT CRACK SEALING PROJ",
+      "cost_low": null,
+      "cost_high": null,
+      "cost_display": "See Bid Docs",
+      "ad_date": null,
+      "let_date": null,
+      "project_type": "Pavement",
+      "location": "Concord Bids",
+      "district": null,
+      "url": "https://www.concordnh.gov/Bids.aspx",
+      "source": "Concord Bids Municipal",
+      "business_lines": [
+        "hma"
+      ]
+    },
+    {
+      "id": "6a8c3f6d15fa",
+      "state": "NH",
+      "project_id": null,
+      "description": "Concord Bids: B14-27 Pump Station No. 4 DemolitionSeparate sealed Bids for the construction of Pump Station No. 4 Demolition Project. The project includes demolition of water piping, pumps, chemical feed systems, a",
+      "cost_low": null,
+      "cost_high": null,
+      "cost_display": "See Bid Docs",
+      "ad_date": null,
+      "let_date": null,
+      "project_type": "Pavement",
+      "location": "Concord Bids",
+      "district": null,
+      "url": "https://www.concordnh.gov/Bids.aspx",
+      "source": "Concord Bids Municipal",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "6a8c3f6d15fa",
+      "state": "NH",
+      "project_id": null,
+      "description": "Concord Bids: B14-27 Pump Station No. 4 DemolitionSeparate sealed Bids for the construction of Pump Station No. 4 Demolition Project. The project includes demolition of water piping, pumps, chemical feed systems, a",
+      "cost_low": null,
+      "cost_high": null,
+      "cost_display": "See Bid Docs",
+      "ad_date": null,
+      "let_date": null,
+      "project_type": "Pavement",
+      "location": "Concord Bids",
+      "district": null,
+      "url": "https://www.concordnh.gov/Bids.aspx",
+      "source": "Concord Bids Municipal",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "995f7754c91d",
+      "state": "NH",
+      "project_id": "RFP 13-27",
+      "description": "Concord Bids: RFP 13-27 WHITE PARK HOCKEY RINK REPLACEMENTThe City of Concord, NH is seeking proposals for replacing the hockey rink at White Park located at 1 White St, Concord, NH. Construction is scheduled for t",
+      "cost_low": null,
+      "cost_high": null,
+      "cost_display": "See Bid Docs",
+      "ad_date": null,
+      "let_date": null,
+      "project_type": "Pavement",
+      "location": "Concord Bids",
+      "district": null,
+      "url": "https://www.concordnh.gov/Bids.aspx",
+      "source": "Concord Bids Municipal",
+      "business_lines": [
+        "ready_mix"
+      ]
+    },
+    {
+      "id": "995f7754c91d",
+      "state": "NH",
+      "project_id": "RFP 13-27",
+      "description": "Concord Bids: RFP 13-27 WHITE PARK HOCKEY RINK REPLACEMENTThe City of Concord, NH is seeking proposals for replacing the hockey rink at White Park located at 1 White St, Concord, NH. Construction is scheduled for t",
+      "cost_low": null,
+      "cost_high": null,
+      "cost_display": "See Bid Docs",
+      "ad_date": null,
+      "let_date": null,
+      "project_type": "Pavement",
+      "location": "Concord Bids",
+      "district": null,
+      "url": "https://www.concordnh.gov/Bids.aspx",
+      "source": "Concord Bids Municipal",
+      "business_lines": [
+        "ready_mix"
+      ]
+    },
+    {
+      "id": "995f7754c91d",
+      "state": "NH",
+      "project_id": "RFP 13-27",
+      "description": "Concord Bids: RFP 13-27 WHITE PARK HOCKEY RINK REPLACEMENTThe City of Concord, NH is seeking proposals for replacing the hockey rink at White Park located at 1 White St, Concord, NH. Construction is scheduled for t",
+      "cost_low": null,
+      "cost_high": null,
+      "cost_display": "See Bid Docs",
+      "ad_date": null,
+      "let_date": null,
+      "project_type": "Pavement",
+      "location": "Concord Bids",
+      "district": null,
+      "url": "https://www.concordnh.gov/Bids.aspx",
+      "source": "Concord Bids Municipal",
+      "business_lines": [
+        "ready_mix"
+      ]
+    },
+    {
+      "id": "995f7754c91d",
+      "state": "NH",
+      "project_id": "RFP 13-27",
+      "description": "Concord Bids: RFP 13-27 WHITE PARK HOCKEY RINK REPLACEMENTThe City of Concord, NH is seeking proposals for replacing the hockey rink at White Park located at 1 White St, Concord, NH. Construction is scheduled for t",
+      "cost_low": null,
+      "cost_high": null,
+      "cost_display": "See Bid Docs",
+      "ad_date": null,
+      "let_date": null,
+      "project_type": "Pavement",
+      "location": "Concord Bids",
+      "district": null,
+      "url": "https://www.concordnh.gov/Bids.aspx",
+      "source": "Concord Bids Municipal",
+      "business_lines": [
+        "ready_mix"
+      ]
+    },
+    {
       "id": "ff6cc90f9923",
       "state": "VT",
       "source": "VTrans",
@@ -24100,13 +24233,13 @@
   ],
   "news": [
     {
-      "id": "1162fd5435d8",
-      "title": "Disappointed by Sen. King\u2019s stance on BAAJA | Letter",
-      "summary": "Sen. King\u2019s\u00a0vote to approve the Bipartisan American Affordability and Jobs Act permitting bill is a major disappointment. The past two years have been a clear demonstration of just how weak our laws are when it comes to executive power. This bill guts environmental, tribal and historical protections",
-      "url": "https://www.pressherald.com/2026/11/28/disappointed-by-sen-kings-stance-on-baaja-letter/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-11-28",
+      "id": "b1d76945780a",
+      "title": "Former Barre city manager appointed interim mayor",
+      "summary": "\u201cNot only is it an honor, because he's got big shoes to fill,\u201d Steve Mackenzie said of former Mayor Thom Lauzon, who died earlier this month. \u201cBut I think it's ironic that my municipal career with my hometown started and ended because of Thom.\u201d\nRead the story on VTDigger here:  Former Barre city ma",
+      "url": "https://vtdigger.org/2026/11/29/former-barre-city-manager-appointed-interim-mayor/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-11-29",
       "category": "news",
       "priority": "medium",
       "business_lines": [
@@ -24114,13 +24247,27 @@
       ]
     },
     {
-      "id": "807aa57437ea",
-      "title": "Milford bridge closes after failing inspection",
-      "summary": "The municipal bridge is being closed due to the results of a recent MassDOT inspection.",
-      "url": "https://www.masslive.com/centralmass/2026/11/central-mass-bridge-closing-for-repairs-after-failing-inspection.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-11-28",
+      "id": "a7b0baac9e5b",
+      "title": "Brunswick Airport meeting was poorly managed | Letter",
+      "summary": "High drama unfolded at the recent public meeting on the plan for Brunswick Airport presented by Midcoast Regional Redevelopment Authority. Council chambers were packed to overflow. The four-hour meeting opened with a 40-minute slide show by MRRA\u2019s consultant. The rest of the meeting was citizen ques",
+      "url": "https://www.pressherald.com/2026/11/29/brunswick-airport-meeting-was-poorly-managed-letter/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-11-29",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "81ee5e85878e",
+      "title": "After helping Democrats win, left-wing creators consider how to champion and challenge them",
+      "summary": "NEW YORK (AP) \u2014 As Democrats reeled from massive defeats in 2024, one of the few things they could agree on was that Republicans had drowned them out online. So left-wing strategists built a new digital infrastructure to change that, elevating feisty social media personalities who capitalized on pub",
+      "url": "https://www.bangordailynews.com/2026/11/29/nation/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-11-29",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -24173,12 +24320,12 @@
   "market_health": {
     "dot_pipeline": {
       "score": 10,
-      "trend": "down",
+      "trend": "stable",
       "action": "Aggressive expansion - strong near-term pipeline",
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-11-28T18:37:22.915503",
+      "updated": "2026-11-29T18:55:47.462090",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24288,24 +24435,24 @@
       }
     },
     "housing_permits": {
-      "score": 6.5,
-      "trend": "stable",
-      "action": "Monitor trends",
-      "raw": 15000,
-      "raw_display": "15,000 units/mo",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-11-28T18:37:22.915503"
-    },
-    "construction_spending": {
-      "score": 5.0,
+      "score": 4.7,
       "trend": "stable",
       "action": "Selective investment",
-      "raw": 143000,
-      "raw_display": "$143.0B SAAR",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-11-28T18:37:22.915503"
+      "raw": 8878.070495954398,
+      "raw_display": "8,878 units/mo",
+      "yoy_change": -1.3,
+      "source": "FRED API",
+      "updated": "2026-11-29T18:55:47.462090"
+    },
+    "construction_spending": {
+      "score": 5.6,
+      "trend": "up",
+      "action": "Selective investment",
+      "raw": 150941.0,
+      "raw_display": "$150.9B SAAR",
+      "yoy_change": 3.9,
+      "source": "FRED API",
+      "updated": "2026-11-29T18:55:47.462090"
     },
     "migration": {
       "score": 5.0,
@@ -24315,35 +24462,35 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-11-28T18:37:22.915503"
+      "updated": "2026-11-29T18:55:47.462090"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 875000,
-      "raw_display": "875K workers",
+      "raw": 1010500.0,
+      "raw_display": "1010K workers",
       "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-11-28T18:37:22.915503"
+      "source": "FRED API",
+      "updated": "2026-11-29T18:55:47.462090"
     },
     "input_cost": {
-      "score": 9.5,
-      "trend": "stable",
+      "score": 7.4,
+      "trend": "up",
       "action": "Lock contracts",
-      "raw_display": "Gas $3.18 | Diesel $4.31",
+      "raw_display": "Gas $3.78 | Diesel $6.06",
       "gasoline": {
-        "price": 3.18,
-        "score": 9.9,
+        "price": 3.78,
+        "score": 8.1,
         "weight": "60%"
       },
       "diesel": {
-        "price": 4.31,
-        "score": 8.8,
+        "price": 6.06,
+        "score": 6.4,
         "weight": "40%"
       },
-      "source": "historical data",
-      "updated": "2026-11-28T18:37:22.915503"
+      "source": "EIA API (Gas + Diesel)",
+      "updated": "2026-11-29T18:55:47.462090"
     },
     "infrastructure_funding": {
       "score": 8.9,
@@ -24352,19 +24499,19 @@
       "raw": 7000000000,
       "raw_display": "$7.0B",
       "source": "IIJA hardcoded",
-      "updated": "2026-11-28T18:37:22.915503"
+      "updated": "2026-11-29T18:55:47.462090"
     },
-    "overall_score": 7.3,
+    "overall_score": 6.9,
     "overall_status": "stable",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "fallback",
-      "construction_spending": "fallback",
+      "housing_permits": "FRED API",
+      "construction_spending": "FRED API",
       "migration": "Census API",
-      "construction_employment": "fallback",
-      "input_cost": "historical data",
+      "construction_employment": "FRED API",
+      "input_cost": "EIA API (Gas + Diesel)",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-11-28T18:37:22.915503"
+    "calculated_at": "2026-11-29T18:55:47.462090"
   }
 }

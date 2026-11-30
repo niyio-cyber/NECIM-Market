@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T18:57:43.794844Z",
+  "generated": "2026-11-30T23:46:43.459215Z",
   "summary": {
-    "total_opportunities": 1172,
+    "total_opportunities": 1176,
     "total_value_low": 10119560641,
     "total_value_high": 14503131073,
     "forward_pipeline": 5815634470.0,
@@ -9,18 +9,18 @@
     "pipeline_yoy_pct": -39.9,
     "by_state": {
       "VT": 42,
-      "NH": 10,
-      "ME": 170,
-      "MA": 599,
+      "NH": 11,
+      "ME": 171,
+      "MA": 601,
       "NY": 1,
       "RI": 7,
       "CT": 341,
       "PA": 8
     },
     "by_category": {
-      "dot_letting": 1172,
+      "dot_letting": 1173,
       "news": 6,
-      "funding": 0
+      "funding": 3
     },
     "pipeline_analysis": {
       "project_types": [
@@ -42,7 +42,7 @@
           "value": 5668046584
         },
         "Pavement": {
-          "count": 703,
+          "count": 704,
           "value": 3070042217
         },
         "Safety": {
@@ -122,7 +122,7 @@
           "value": 0
         },
         "NH": {
-          "count": 8,
+          "count": 9,
           "value": 0
         },
         "ME": {
@@ -175,7 +175,7 @@
             "value": 0
           },
           "Pavement": {
-            "count": 8,
+            "count": 9,
             "value": 0
           },
           "Safety": {
@@ -16118,6 +16118,25 @@
       ]
     },
     {
+      "id": "7f012ea5af37",
+      "state": "NH",
+      "project_id": null,
+      "description": "Manchester Bids: 2600069 Water Works: RFQ FOR COHAS PUMP STATION & LAKE MASSABESIC WTP UPGRADESQuestions: jbouvier@manchesternh.gov. RFQ RFQ Due: 12/17/2026By 2:00PM ",
+      "cost_low": null,
+      "cost_high": null,
+      "cost_display": "See Bid Docs",
+      "ad_date": null,
+      "let_date": null,
+      "project_type": "Pavement",
+      "location": "Manchester Bids",
+      "district": null,
+      "url": "https://www.manchesternh.gov/Departments/Purchasing/Bid-Opportunities-and-Results",
+      "source": "Manchester Bids Municipal",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "995f7754c91d",
       "state": "NH",
       "project_id": "RFP 13-27",
@@ -24233,6 +24252,104 @@
   ],
   "news": [
     {
+      "id": "e22a93638162",
+      "title": "Grateful for Sen. Susan Collins\u2019 service and legacy | Letter",
+      "summary": "The season of Thanksgiving, we have so many blessings to count: our church, our family, and this beautiful place we call home. This year, we add our deep and abiding gratitude for our senator, Susan Collins. For three decades, Sen. Collins has been the consummate public servant who has represented o",
+      "url": "https://www.pressherald.com/2026/11/30/grateful-for-sen-susan-collins-service-and-legacy-letter/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-11-30",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "6837e8f9a148",
+      "title": "Teddy Bear Toss at Wednesday\u2019s Husson men\u2019s basketball game",
+      "summary": "BANGOR \u2014 For its holiday service project this year, the Husson University\u2019s Sport Management Professional Development Association is hosting a Teddy Bear Toss during halftime at the Husson men\u2019s basketball game against the University of Maine at Fort Kent on Wednesday, Dec. 2 (tip-off at 7 p.m. at N",
+      "url": "https://www.bangordailynews.com/2026/11/30/bdn-maine/teddy-bear-toss-at-wednesdays-husson-mens-basketball-game/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-11-30",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "af0f38384208",
+      "title": "Goodwill Northern New England selected for $100,000 Grant and Leadership Development Program to expand employment pathways across the state",
+      "summary": "PORTLAND \u2014 More than 23,000 Maine Supplemental Nutrition Assistance Program recipients are currently classified as work registrants, underscoring the potential need for employment and training support across the state. To help expand access to those opportunities, Bank of America named Goodwill Nort",
+      "url": "https://www.bangordailynews.com/2026/11/30/bdn-maine/goodwill-northern-new-england-selected-for-100000-grant-and-leadership-development-program-to-expand-employment-pathways-across-the-state/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-11-30",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "fcc7c63190c1",
+      "title": "Rejected Hampton Rest Stop Bidder Had $240 Million for Project",
+      "summary": "Three of Seacoast\u2019s equity partners, Brad Pernaw, Michael Sydney, and Robert Singer, produced documentation showing they had more than $239 million in ready money for the project, whereas the state was requiring bidder to prove they could come up with the total estimated costs of $85 million, accord",
+      "url": "https://indepthnh.org/2026/11/30/rejected-hampton-rest-stop-bidder-had-240-million-for-project/",
+      "source": "InDepthNH",
+      "state": "NH",
+      "date": "2026-11-30",
+      "category": "funding",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "e03b2a1c202f",
+      "title": "Springfield developer among buyers of former Southbridge Hotel & Conference Center",
+      "summary": "Dinesh Patel has worked with partners to revive Tower Square and its hotel in downtown Springfield.",
+      "url": "https://www.masslive.com/centralmass/2026/11/springfield-developer-among-buyers-of-former-southbridge-hotel-conference-center.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-11-30",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "8c089cadc8b4",
+      "title": "Amazon slashed $52 off the wireless CarPlay & Android Auto adapter meant for holiday road trips",
+      "summary": "This 3-in-1 adapter turns your wired CarPlay into a wireless system \u2014 and streams Netflix, YouTube and TikTok through your hotspot while you're parked. Grab it now during Amazon's Cyber Monday sale.",
+      "url": "https://www.masslive.com/shopping-deals/2026/11/amazon-slashed-52-off-the-wireless-carplay-android-auto-adapter-meant-for-holiday-road-trips.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-11-30",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "4c18ffdb248e",
+      "title": "How CT finances the rebuild of its transportation system",
+      "summary": "CT DOT oversees a capital program to maintain and upgrade the transportation system. Here's how it's funded.",
+      "url": "https://ctmirror.org/2026/11/30/ct-budget-special-transportation-fund/",
+      "source": "CT Mirror",
+      "state": "CT",
+      "date": "2026-11-30",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "b1d76945780a",
       "title": "Former Barre city manager appointed interim mayor",
       "summary": "\u201cNot only is it an honor, because he's got big shoes to fill,\u201d Steve Mackenzie said of former Mayor Thom Lauzon, who died earlier this month. \u201cBut I think it's ironic that my municipal career with my hometown started and ended because of Thom.\u201d\nRead the story on VTDigger here:  Former Barre city ma",
@@ -24242,34 +24359,6 @@
       "date": "2026-11-29",
       "category": "news",
       "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "a7b0baac9e5b",
-      "title": "Brunswick Airport meeting was poorly managed | Letter",
-      "summary": "High drama unfolded at the recent public meeting on the plan for Brunswick Airport presented by Midcoast Regional Redevelopment Authority. Council chambers were packed to overflow. The four-hour meeting opened with a 40-minute slide show by MRRA\u2019s consultant. The rest of the meeting was citizen ques",
-      "url": "https://www.pressherald.com/2026/11/29/brunswick-airport-meeting-was-poorly-managed-letter/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-11-29",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "81ee5e85878e",
-      "title": "After helping Democrats win, left-wing creators consider how to champion and challenge them",
-      "summary": "NEW YORK (AP) \u2014 As Democrats reeled from massive defeats in 2024, one of the few things they could agree on was that Republicans had drowned them out online. So left-wing strategists built a new digital infrastructure to change that, elevating feisty social media personalities who capitalized on pub",
-      "url": "https://www.bangordailynews.com/2026/11/29/nation/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-11-29",
-      "category": "news",
-      "priority": "high",
       "business_lines": [
         "highway"
       ]
@@ -24287,34 +24376,6 @@
       "business_lines": [
         "highway"
       ]
-    },
-    {
-      "id": "c88a0d904c66",
-      "title": "State Threatened Charges When Common Man Disputed Hampton Bid",
-      "summary": "According to documents made public this week, when [Brad] Pernaw complained about the bidding process the state threatened to bring criminal charges against him and his company. \nThe post State Threatened Charges When Common Man Disputed Hampton Bid appeared first on InDepthNH.org.",
-      "url": "https://indepthnh.org/2026/11/25/state-threatened-charges-when-common-man-disputed-hampton-bid/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-11-26",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "17ca46dc0864",
-      "title": "DHS contract for downtown Hartford parking under review",
-      "summary": "The Capital Region Development Authority is reviewing a Hartford parking lease signed by the Department of Homeland Security.",
-      "url": "https://ctmirror.org/2026/11/24/dhs-parking-ice-downtown-hartford-garage-crda/",
-      "source": "CT Mirror",
-      "state": "CT",
-      "date": "2026-11-24",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
     }
   ],
   "market_health": {
@@ -24325,7 +24386,7 @@
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-11-29T18:57:43.303617",
+      "updated": "2026-11-30T23:46:03.577701",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24435,24 +24496,24 @@
       }
     },
     "housing_permits": {
-      "score": 6.5,
-      "trend": "stable",
-      "action": "Monitor trends",
-      "raw": 15000,
-      "raw_display": "15,000 units/mo",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-11-29T18:57:43.303617"
-    },
-    "construction_spending": {
-      "score": 5.0,
+      "score": 4.7,
       "trend": "stable",
       "action": "Selective investment",
-      "raw": 143000,
-      "raw_display": "$143.0B SAAR",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-11-29T18:57:43.303617"
+      "raw": 8878.070495954398,
+      "raw_display": "8,878 units/mo",
+      "yoy_change": -1.3,
+      "source": "FRED API",
+      "updated": "2026-11-30T23:46:03.577701"
+    },
+    "construction_spending": {
+      "score": 5.6,
+      "trend": "up",
+      "action": "Selective investment",
+      "raw": 150941.0,
+      "raw_display": "$150.9B SAAR",
+      "yoy_change": 3.9,
+      "source": "FRED API",
+      "updated": "2026-11-30T23:46:03.577701"
     },
     "migration": {
       "score": 5.0,
@@ -24462,17 +24523,17 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-11-29T18:57:43.303617"
+      "updated": "2026-11-30T23:46:03.577701"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 875000,
-      "raw_display": "875K workers",
+      "raw": 1010500.0,
+      "raw_display": "1010K workers",
       "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-11-29T18:57:43.303617"
+      "source": "FRED API",
+      "updated": "2026-11-30T23:46:03.577701"
     },
     "input_cost": {
       "score": 9.5,
@@ -24489,8 +24550,8 @@
         "score": 8.8,
         "weight": "40%"
       },
-      "source": "historical data",
-      "updated": "2026-11-29T18:57:43.303617"
+      "source": "EIA API (Gas + Diesel)",
+      "updated": "2026-11-30T23:46:03.577701"
     },
     "infrastructure_funding": {
       "score": 8.9,
@@ -24499,19 +24560,19 @@
       "raw": 7000000000,
       "raw_display": "$7.0B",
       "source": "IIJA hardcoded",
-      "updated": "2026-11-29T18:57:43.303617"
+      "updated": "2026-11-30T23:46:03.577701"
     },
-    "overall_score": 7.3,
+    "overall_score": 7.1,
     "overall_status": "stable",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "fallback",
-      "construction_spending": "fallback",
+      "housing_permits": "FRED API",
+      "construction_spending": "FRED API",
       "migration": "Census API",
-      "construction_employment": "fallback",
-      "input_cost": "historical data",
+      "construction_employment": "FRED API",
+      "input_cost": "EIA API (Gas + Diesel)",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-11-29T18:57:43.303617"
+    "calculated_at": "2026-11-30T23:46:03.577701"
   }
 }

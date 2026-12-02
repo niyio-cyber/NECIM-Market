@@ -1,26 +1,26 @@
 {
-  "generated": "2026-11-30T23:49:40.527834Z",
+  "generated": "2026-12-02T08:19:21.280361Z",
   "summary": {
-    "total_opportunities": 1176,
+    "total_opportunities": 1174,
     "total_value_low": 10119560641,
     "total_value_high": 14503131073,
     "forward_pipeline": 5815634470.0,
     "forward_pipeline_display": "$5.8B",
     "pipeline_yoy_pct": -39.9,
     "by_state": {
-      "VT": 42,
-      "NH": 12,
-      "ME": 171,
-      "MA": 601,
+      "VT": 44,
+      "NH": 11,
+      "ME": 170,
+      "MA": 599,
       "NY": 1,
       "RI": 7,
-      "CT": 341,
+      "CT": 345,
       "PA": 8
     },
     "by_category": {
       "dot_letting": 1173,
-      "news": 7,
-      "funding": 3
+      "news": 11,
+      "funding": 1
     },
     "pipeline_analysis": {
       "project_types": [
@@ -17350,7 +17350,7 @@
       "cost_high": null,
       "cost_display": "See Bid Docs",
       "ad_date": null,
-      "let_date": "2026-12-09",
+      "let_date": "2026-12-16",
       "fiscal_year": "FY2027",
       "project_type": "Pavement",
       "location": null,
@@ -24252,13 +24252,13 @@
   ],
   "news": [
     {
-      "id": "e22a93638162",
-      "title": "Grateful for Sen. Susan Collins\u2019 service and legacy | Letter",
-      "summary": "The season of Thanksgiving, we have so many blessings to count: our church, our family, and this beautiful place we call home. This year, we add our deep and abiding gratitude for our senator, Susan Collins. For three decades, Sen. Collins has been the consummate public servant who has represented o",
-      "url": "https://www.pressherald.com/2026/11/30/grateful-for-sen-susan-collins-service-and-legacy-letter/",
+      "id": "e61c58fb1862",
+      "title": "High schools Tuesday: Yarmouth/Freeport girls hockey tops Biddeford co-op",
+      "summary": "Maya Nasveschuk leads the way with three goals and an assist. Maya Nasveschuk completed a hat trick in the third period and also set up a goal as Yarmouth/Freeport earned a 5-2 win over Biddeford/Thornton/Kennebunk/Wells in a girls hockey game Tuesday night at Travis Roy Arena. Avery Robinson and Er",
+      "url": "https://www.pressherald.com/2026/12/01/high-schools-tuesday-yarmouth-freeport-girls-hockey-tops-biddeford-co-op/",
       "source": "Portland Press Herald",
       "state": "ME",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -24266,13 +24266,13 @@
       ]
     },
     {
-      "id": "6837e8f9a148",
-      "title": "Teddy Bear Toss at Wednesday\u2019s Husson men\u2019s basketball game",
-      "summary": "BANGOR \u2014 For its holiday service project this year, the Husson University\u2019s Sport Management Professional Development Association is hosting a Teddy Bear Toss during halftime at the Husson men\u2019s basketball game against the University of Maine at Fort Kent on Wednesday, Dec. 2 (tip-off at 7 p.m. at N",
-      "url": "https://www.bangordailynews.com/2026/11/30/bdn-maine/teddy-bear-toss-at-wednesdays-husson-mens-basketball-game/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-11-30",
+      "id": "a84e550e69a1",
+      "title": "Yes, I have road rage. You should, too",
+      "summary": "Every day I cross the same crosswalk with a pedestrian light system that I press the button for. Each day I count the cars that blow past with disregard.",
+      "url": "https://ctmirror.org/2026/12/02/yes-i-have-roadrage-and-you-should-too/",
+      "source": "CT Mirror",
+      "state": "CT",
+      "date": "2026-12-02",
       "category": "news",
       "priority": "medium",
       "business_lines": [
@@ -24280,15 +24280,85 @@
       ]
     },
     {
-      "id": "af0f38384208",
-      "title": "Goodwill Northern New England selected for $100,000 Grant and Leadership Development Program to expand employment pathways across the state",
-      "summary": "PORTLAND \u2014 More than 23,000 Maine Supplemental Nutrition Assistance Program recipients are currently classified as work registrants, underscoring the potential need for employment and training support across the state. To help expand access to those opportunities, Bank of America named Goodwill Nort",
-      "url": "https://www.bangordailynews.com/2026/11/30/bdn-maine/goodwill-northern-new-england-selected-for-100000-grant-and-leadership-development-program-to-expand-employment-pathways-across-the-state/",
+      "id": "479569c064c9",
+      "title": "Himes splits from CT delegation on permitting reform bill",
+      "summary": "CT's four other House members opposed a bill to overhaul the approval process for energy projects. Some environmental groups were also split.",
+      "url": "https://ctmirror.org/2026/12/01/himes-splits-from-ct-delegation-on-permitting-reform-bill/",
+      "source": "CT Mirror",
+      "state": "CT",
+      "date": "2026-12-02",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "501af8224b2b",
+      "title": "Voters want affordability, and that starts with building homes",
+      "summary": "The new Legislature can ease Vermonters\u2019 budgets by giving small towns a simple model zoning code and fixing a permit appeals system that has stalled housing projects for years.\nRead the story on VTDigger here:  Voters want affordability, and that starts with building homes.",
+      "url": "https://vtdigger.org/2026/12/01/opinion-voters-want-affordability-and-that-starts-with-building-homes/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-01",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "e93b83e0de17",
+      "title": "Vermont\u2019s U.S. senators back Chris Van Hollen\u2019s losing bid for Senate leader",
+      "summary": "Sen. Peter Welch was previously undecided but joined Sen. Bernie Sanders on Tuesday in voting against Sen. Chuck Schumer\u2019s bid for the top leadership post. \nRead the story on VTDigger here:  Vermont\u2019s U.S. senators back Chris Van Hollen\u2019s losing bid for Senate leader.",
+      "url": "https://vtdigger.org/2026/12/01/vermonts-u-s-senators-back-chris-van-hollens-losing-bid-for-senate-leader/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-01",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "aggregates"
+      ]
+    },
+    {
+      "id": "796da16f83e1",
+      "title": "Driver airlifted after I-95 crash in central Maine",
+      "summary": "The crash at mile 128 on the southbound side of the highway was reported just after 1 p.m. Tuesday.",
+      "url": "https://www.bangordailynews.com/2026/12/01/central-maine/central-maine-police-courts/i-95-crash-oakland-maine/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-11-30",
-      "category": "funding",
+      "date": "2026-12-01",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "7e4aeb683906",
+      "title": "Hartford corporate and public leaders lay out \u2018One Vision\u2019 revitalization plan",
+      "summary": "A committee of Hartford leaders outlined plans for a multiyear redevelopment of CT's capital city, known as One Hartford Vision.",
+      "url": "https://ctmirror.org/2026/12/01/hartford-revitalization-plan-one-vision/",
+      "source": "CT Mirror",
+      "state": "CT",
+      "date": "2026-12-01",
+      "category": "news",
       "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "a0dad1826824",
+      "title": "Gomes, Ganim rematch could become 3-way Bridgeport primary",
+      "summary": "A mayoral race rematch between John Gomes and Joe Ganim could be shaken up if another well-known Democrat decides to run: Rep. Chris Rosario.",
+      "url": "https://ctmirror.org/2026/12/01/bridgeport-mayor-joe-ganim-john-gomes-christopher-rosario/",
+      "source": "CT Mirror",
+      "state": "CT",
+      "date": "2026-12-01",
+      "category": "news",
+      "priority": "high",
       "business_lines": [
         "highway"
       ]
@@ -24322,34 +24392,6 @@
       ]
     },
     {
-      "id": "e03b2a1c202f",
-      "title": "Springfield developer among buyers of former Southbridge Hotel & Conference Center",
-      "summary": "Dinesh Patel has worked with partners to revive Tower Square and its hotel in downtown Springfield.",
-      "url": "https://www.masslive.com/centralmass/2026/11/springfield-developer-among-buyers-of-former-southbridge-hotel-conference-center.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-11-30",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "8c089cadc8b4",
-      "title": "Amazon slashed $52 off the wireless CarPlay & Android Auto adapter meant for holiday road trips",
-      "summary": "This 3-in-1 adapter turns your wired CarPlay into a wireless system \u2014 and streams Netflix, YouTube and TikTok through your hotspot while you're parked. Grab it now during Amazon's Cyber Monday sale.",
-      "url": "https://www.masslive.com/shopping-deals/2026/11/amazon-slashed-52-off-the-wireless-carplay-android-auto-adapter-meant-for-holiday-road-trips.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-11-30",
-      "category": "funding",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
       "id": "4c18ffdb248e",
       "title": "How CT finances the rebuild of its transportation system",
       "summary": "CT DOT oversees a capital program to maintain and upgrade the transportation system. Here's how it's funded.",
@@ -24376,20 +24418,6 @@
       "business_lines": [
         "highway"
       ]
-    },
-    {
-      "id": "fa1312ddaa7a",
-      "title": "Woman Died, Man and Child Hurt in Thanksgiving Night Fire",
-      "summary": "At 11:11 p.m. Thanksgiving, a 911 caller reported hearing an explosion and then observed a home on fire at 298 Pleasant Pond Road in Francestown. The caller indicated that one person may still be inside the home.\nThe post Woman Died, Man and Child Hurt in Thanksgiving Night Fire appeared first on In",
-      "url": "https://indepthnh.org/2026/11/27/woman-died-man-and-child-hurt-in-thanksgiving-night-fire/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-11-27",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
     }
   ],
   "market_health": {
@@ -24400,7 +24428,7 @@
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-11-30T23:49:40.249410",
+      "updated": "2026-12-02T08:18:42.765131",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24510,24 +24538,24 @@
       }
     },
     "housing_permits": {
-      "score": 6.5,
-      "trend": "stable",
-      "action": "Monitor trends",
-      "raw": 15000,
-      "raw_display": "15,000 units/mo",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-11-30T23:49:40.249410"
-    },
-    "construction_spending": {
-      "score": 5.0,
+      "score": 4.7,
       "trend": "stable",
       "action": "Selective investment",
-      "raw": 143000,
-      "raw_display": "$143.0B SAAR",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-11-30T23:49:40.249410"
+      "raw": 8878.070495954398,
+      "raw_display": "8,878 units/mo",
+      "yoy_change": -1.3,
+      "source": "FRED API",
+      "updated": "2026-12-02T08:18:42.765131"
+    },
+    "construction_spending": {
+      "score": 5.6,
+      "trend": "up",
+      "action": "Selective investment",
+      "raw": 149970.0,
+      "raw_display": "$150.0B SAAR",
+      "yoy_change": 4.2,
+      "source": "FRED API",
+      "updated": "2026-12-02T08:18:42.765131"
     },
     "migration": {
       "score": 5.0,
@@ -24537,17 +24565,17 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-11-30T23:49:40.249410"
+      "updated": "2026-12-02T08:18:42.765131"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 875000,
-      "raw_display": "875K workers",
+      "raw": 1010500.0,
+      "raw_display": "1010K workers",
       "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-11-30T23:49:40.249410"
+      "source": "FRED API",
+      "updated": "2026-12-02T08:18:42.765131"
     },
     "input_cost": {
       "score": 9.5,
@@ -24564,8 +24592,8 @@
         "score": 8.8,
         "weight": "40%"
       },
-      "source": "historical data",
-      "updated": "2026-11-30T23:49:40.249410"
+      "source": "EIA API (Gas + Diesel)",
+      "updated": "2026-12-02T08:18:42.765131"
     },
     "infrastructure_funding": {
       "score": 8.9,
@@ -24574,19 +24602,19 @@
       "raw": 7000000000,
       "raw_display": "$7.0B",
       "source": "IIJA hardcoded",
-      "updated": "2026-11-30T23:49:40.249410"
+      "updated": "2026-12-02T08:18:42.765131"
     },
-    "overall_score": 7.3,
+    "overall_score": 7.1,
     "overall_status": "stable",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "fallback",
-      "construction_spending": "fallback",
+      "housing_permits": "FRED API",
+      "construction_spending": "FRED API",
       "migration": "Census API",
-      "construction_employment": "fallback",
-      "input_cost": "historical data",
+      "construction_employment": "FRED API",
+      "input_cost": "EIA API (Gas + Diesel)",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-11-30T23:49:40.249410"
+    "calculated_at": "2026-12-02T08:18:42.765131"
   }
 }

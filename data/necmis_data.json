@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T19:00:29.643171Z",
+  "generated": "2026-12-06T18:56:57.054361Z",
   "summary": {
-    "total_opportunities": 1173,
+    "total_opportunities": 1174,
     "total_value_low": 10119560641,
     "total_value_high": 14503131073,
     "forward_pipeline": 5815634470.0,
@@ -10,8 +10,8 @@
     "by_state": {
       "VT": 42,
       "NH": 7,
-      "ME": 168,
-      "MA": 601,
+      "ME": 171,
+      "MA": 599,
       "NY": 1,
       "RI": 7,
       "CT": 344,
@@ -20,7 +20,7 @@
     "by_category": {
       "dot_letting": 1172,
       "news": 5,
-      "funding": 1
+      "funding": 2
     },
     "pipeline_analysis": {
       "project_types": [
@@ -24237,13 +24237,27 @@
   ],
   "news": [
     {
-      "id": "97983fb134b0",
-      "title": "Where to watch UConn vs. Maryland women\u2019s basketball for free today",
-      "summary": "The No. 6 Huskies head on the road to face the 7-1 Terrapins Saturday.",
-      "url": "https://www.masslive.com/tv/2026/12/where-to-watch-uconn-vs-maryland-womens-basketball-for-free-today.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-05",
+      "id": "df534761375c",
+      "title": "Vermont projects awarded $8.2 million in regional economic development grants",
+      "summary": "The funding will support everything from new housing to modernized workforce training for loggers.\nRead the story on VTDigger here:  Vermont projects awarded $8.2 million in regional economic development grants.",
+      "url": "https://vtdigger.org/2026/12/06/vermont-projects-awarded-8-2-million-in-regional-economic-development-grants/",
+      "source": "VTDigger",
+      "state": "VT",
+      "date": "2026-12-06",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "6d91fed571a0",
+      "title": "Municipal Waste Solutions CEO says Hampden plant almost at capacity",
+      "summary": "CEO Michael Carroll said with Augusta's Hatch Hill landfill coming aboard, they will have to think about adding a second facility.",
+      "url": "https://www.bangordailynews.com/2026/12/06/bangor/bangor-environment/municipal-waste-solutions-hampden-plant-almost-at-capacity/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-06",
       "category": "news",
       "priority": "medium",
       "business_lines": [
@@ -24251,12 +24265,26 @@
       ]
     },
     {
-      "id": "a74c00bbd184",
-      "title": "NH man arrested after crashing into state police cruiser in Boston",
-      "summary": "The cruiser was parked along the side of the road, serving as part of a protective detail for MassDOT maintenance.",
-      "url": "https://www.masslive.com/news/2026/12/trooper-hospitalized-after-cruiser-struck-by-fleeing-driver-on-boston-highway.html",
-      "source": "MassLive",
-      "state": "MA",
+      "id": "e1a661db08a6",
+      "title": "Chuck Schumer will not seek reelection in 2028",
+      "summary": "WASHINGTON (AP) \u2014 New York Senator Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek reelection in 2028. Schumer\u2019s office confirmed the news originally reported in the New York Times. Democrats elected Schumer as Senate majori",
+      "url": "https://www.bangordailynews.com/2026/12/06/nation/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-06",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "946f4f465158",
+      "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+      "summary": "NEW YORK (AP) \u2014 New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work. \u201cHis life was not cheap. Our lives are not chea",
+      "url": "https://www.bangordailynews.com/2026/12/05/nation/new-yorkers-march-across-brooklyn-bridge-to-honor-chinese-chef-killed-on-subway/",
+      "source": "Bangor Daily News",
+      "state": "ME",
       "date": "2026-12-05",
       "category": "news",
       "priority": "high",
@@ -24305,20 +24333,6 @@
       "business_lines": [
         "highway"
       ]
-    },
-    {
-      "id": "9c974623b1e8",
-      "title": "Selling development rights kept our dairy farm going",
-      "summary": "Conserving a farm keeps the land affordable for the next generation and protects it from development.\nRead the story on VTDigger here:  Selling development rights kept our dairy farm going.",
-      "url": "https://vtdigger.org/2026/12/02/opinion-selling-development-rights-kept-our-dairy-farm-going/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-02",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
     }
   ],
   "market_health": {
@@ -24329,7 +24343,7 @@
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-12-05T19:00:29.172827",
+      "updated": "2026-12-06T18:56:46.326697",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24439,24 +24453,24 @@
       }
     },
     "housing_permits": {
-      "score": 6.5,
-      "trend": "stable",
-      "action": "Monitor trends",
-      "raw": 15000,
-      "raw_display": "15,000 units/mo",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-05T19:00:29.172827"
-    },
-    "construction_spending": {
-      "score": 5.0,
+      "score": 4.7,
       "trend": "stable",
       "action": "Selective investment",
-      "raw": 143000,
-      "raw_display": "$143.0B SAAR",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-05T19:00:29.172827"
+      "raw": 8878.070495954398,
+      "raw_display": "8,878 units/mo",
+      "yoy_change": -1.3,
+      "source": "FRED API",
+      "updated": "2026-12-06T18:56:46.326697"
+    },
+    "construction_spending": {
+      "score": 5.6,
+      "trend": "up",
+      "action": "Selective investment",
+      "raw": 149970.0,
+      "raw_display": "$150.0B SAAR",
+      "yoy_change": 4.2,
+      "source": "FRED API",
+      "updated": "2026-12-06T18:56:46.326697"
     },
     "migration": {
       "score": 5.0,
@@ -24466,35 +24480,35 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-12-05T19:00:29.172827"
+      "updated": "2026-12-06T18:56:46.326697"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 875000,
-      "raw_display": "875K workers",
+      "raw": 1010500.0,
+      "raw_display": "1010K workers",
       "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-05T19:00:29.172827"
+      "source": "FRED API",
+      "updated": "2026-12-06T18:56:46.326697"
     },
     "input_cost": {
-      "score": 9.5,
-      "trend": "stable",
+      "score": 7.6,
+      "trend": "up",
       "action": "Lock contracts",
-      "raw_display": "Gas $3.18 | Diesel $4.31",
+      "raw_display": "Gas $3.63 | Diesel $5.87",
       "gasoline": {
-        "price": 3.18,
-        "score": 9.9,
+        "price": 3.63,
+        "score": 8.3,
         "weight": "60%"
       },
       "diesel": {
-        "price": 4.31,
-        "score": 8.8,
+        "price": 5.87,
+        "score": 6.6,
         "weight": "40%"
       },
-      "source": "historical data",
-      "updated": "2026-12-05T19:00:29.172827"
+      "source": "EIA API (Gas + Diesel)",
+      "updated": "2026-12-06T18:56:46.326697"
     },
     "infrastructure_funding": {
       "score": 8.9,
@@ -24503,19 +24517,19 @@
       "raw": 7000000000,
       "raw_display": "$7.0B",
       "source": "IIJA hardcoded",
-      "updated": "2026-12-05T19:00:29.172827"
+      "updated": "2026-12-06T18:56:46.326697"
     },
-    "overall_score": 7.3,
+    "overall_score": 6.9,
     "overall_status": "stable",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "fallback",
-      "construction_spending": "fallback",
+      "housing_permits": "FRED API",
+      "construction_spending": "FRED API",
       "migration": "Census API",
-      "construction_employment": "fallback",
-      "input_cost": "historical data",
+      "construction_employment": "FRED API",
+      "input_cost": "EIA API (Gas + Diesel)",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-12-05T19:00:29.172827"
+    "calculated_at": "2026-12-06T18:56:46.326697"
   }
 }

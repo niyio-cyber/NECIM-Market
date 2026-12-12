@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11T04:00:17.245362Z",
+  "generated": "2026-12-12T03:48:28.317284Z",
   "summary": {
-    "total_opportunities": 1176,
+    "total_opportunities": 1177,
     "total_value_low": 10119560641,
     "total_value_high": 14503131073,
     "forward_pipeline": 5815634470.0,
@@ -9,9 +9,9 @@
     "pipeline_yoy_pct": -39.9,
     "by_state": {
       "VT": 43,
-      "NH": 7,
-      "ME": 171,
-      "MA": 599,
+      "NH": 8,
+      "ME": 173,
+      "MA": 600,
       "NY": 1,
       "RI": 7,
       "CT": 345,
@@ -19,8 +19,8 @@
     },
     "by_category": {
       "dot_letting": 1174,
-      "news": 5,
-      "funding": 2
+      "news": 8,
+      "funding": 3
     },
     "pipeline_analysis": {
       "project_types": [
@@ -24276,27 +24276,13 @@
   ],
   "news": [
     {
-      "id": "dddbebeaa7da",
-      "title": "Work at Portland\u2019s Congress Square will close High Street at night",
-      "summary": "Construction will close High Street northbound from Congress Street during nighttime hours from Dec. 14-17. It will be one lane during the day.",
-      "url": "https://www.pressherald.com/2026/12/10/work-at-portlands-congress-square-will-close-high-street-at-night/",
+      "id": "fe3a9d27452a",
+      "title": "Biddeford girls basketball aces early test against Thornton Academy",
+      "summary": "With Gabriella Silva and Jordyn Crump leading the way, the Tigers take command early and score an impressive win over their rival.",
+      "url": "https://www.pressherald.com/2026/12/11/biddeford-girls-basketball-aces-early-test-against-thornton-academy/",
       "source": "Portland Press Herald",
       "state": "ME",
-      "date": "2026-12-10",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "453257c23558",
-      "title": "Judge won\u2019t disqualify himself in Kohberger\u2019s bid to withdraw guilty plea to college murders",
-      "summary": "BOISE, Idaho (AP) \u2014 The Idaho judge who sentenced Bryan Kohberger to life in prison without parole for the murders of four University of Idaho students says he won\u2019t disqualify himself from Kohberger\u2019s bid to withdraw his guilty plea. Fourth District Judge Steven Hippler told Kohberger and his defen",
-      "url": "https://www.bangordailynews.com/2026/12/10/nation/judge-wont-disqualify-himself-in-kohbergers-bid-to-withdraw-guilty-plea-to-college-murders/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -24304,13 +24290,83 @@
       ]
     },
     {
-      "id": "7128dd903122",
-      "title": "Broadway will close overnight again for removal of temporary I-95 bridge",
-      "summary": "The road will be closed from 8 p.m. to 6 a.m. Monday through Thursday.",
-      "url": "https://www.bangordailynews.com/2026/12/10/bangor/bangor-government/bangor-maine-broadway-closures-interstate-95-bridge-removal-december-14-17/",
+      "id": "bb2e2cb3e909",
+      "title": "Secretary of education talks Title IX, technical learning in visit to Biddeford school",
+      "summary": "Linda McMahon rounded out a 50-state tour Friday with a stop at Biddeford Regional Center of Technology.",
+      "url": "https://www.pressherald.com/2026/12/11/secretary-of-education-talks-title-ix-technical-learning-in-visit-to-biddeford-school/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-11",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "5d1ce8dfd695",
+      "title": "From Biddeford to beyond: Maine workers help shape the future of aerospace",
+      "summary": "From weaving carbon fibers to developing next-generation materials, FMI offers opportunities to build a career while contributing to some of the world's most ambitious aerospace projects.",
+      "url": "https://www.pressherald.com/2026/12/11/from-biddeford-to-beyond-maine-workers-help-shape-the-future-of-aerospace/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-11",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "d634f7a2a9bd",
+      "title": "Biddeford parking garage subscription rates could increase next year",
+      "summary": "Hourly rates in the Pearl Street garage look likely to remain at $2, but 24/7 reserved spaces could nearly double in cost if the City Council approves.",
+      "url": "https://www.pressherald.com/2026/12/11/biddeford-parking-garage-subscription-rates-could-increase-next-year/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-11",
+      "category": "funding",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "763c96e1a580",
+      "title": "Education Secretary Linda McMahon ends 50-state tour in Maine",
+      "summary": "McMahon visited schools in Windham and Biddeford as part of her \u201cReturning Education to the States Tour.\"",
+      "url": "https://www.bangordailynews.com/2026/12/11/portland/portland-education/linda-mcmahon-visits-maine/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "6fa1b662a76e",
+      "title": "Bill Would Study Forest Carbon Capture and Development of AI Data Centers",
+      "summary": "A study of New Hampshire's private forests being used to offset carbon emissions and how they could be used by AI data centers is part of a bill that legislators will consider in the coming year.\nThe post Bill Would Study Forest Carbon Capture and Development of AI Data Centers appeared first on InD",
+      "url": "https://indepthnh.org/2026/12/11/bill-would-study-forest-carbon-capture-and-development-of-ai-data-centers/",
+      "source": "InDepthNH",
+      "state": "NH",
+      "date": "2026-12-11",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "3aa90ccc1e35",
+      "title": "Low-number whale license plates up for auction in Massachusetts",
+      "summary": "Only an estimated 384 North Atlantic right whales remain in the world. Now you can bid on a Massachusetts license plate that bears that number \u2014 here's how.",
+      "url": "https://www.masslive.com/news/2026/12/rare-mass-whale-license-plates-up-for-auction-with-numbers-as-low-as-4.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-11",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -24382,7 +24438,7 @@
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-12-11T04:00:16.850803",
+      "updated": "2026-12-12T03:48:16.580340",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24492,24 +24548,24 @@
       }
     },
     "housing_permits": {
-      "score": 6.5,
-      "trend": "stable",
-      "action": "Monitor trends",
-      "raw": 15000,
-      "raw_display": "15,000 units/mo",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-11T04:00:16.850803"
-    },
-    "construction_spending": {
-      "score": 5.0,
+      "score": 4.7,
       "trend": "stable",
       "action": "Selective investment",
-      "raw": 143000,
-      "raw_display": "$143.0B SAAR",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-11T04:00:16.850803"
+      "raw": 8878.070495954398,
+      "raw_display": "8,878 units/mo",
+      "yoy_change": -1.3,
+      "source": "FRED API",
+      "updated": "2026-12-12T03:48:16.580340"
+    },
+    "construction_spending": {
+      "score": 5.6,
+      "trend": "up",
+      "action": "Selective investment",
+      "raw": 149970.0,
+      "raw_display": "$150.0B SAAR",
+      "yoy_change": 4.2,
+      "source": "FRED API",
+      "updated": "2026-12-12T03:48:16.580340"
     },
     "migration": {
       "score": 5.0,
@@ -24519,35 +24575,35 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-12-11T04:00:16.850803"
+      "updated": "2026-12-12T03:48:16.580340"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 875000,
-      "raw_display": "875K workers",
+      "raw": 1010500.0,
+      "raw_display": "1010K workers",
       "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-11T04:00:16.850803"
+      "source": "FRED API",
+      "updated": "2026-12-12T03:48:16.580340"
     },
     "input_cost": {
-      "score": 9.5,
-      "trend": "stable",
+      "score": 7.8,
+      "trend": "up",
       "action": "Lock contracts",
-      "raw_display": "Gas $3.18 | Diesel $4.31",
+      "raw_display": "Gas $3.51 | Diesel $5.77",
       "gasoline": {
-        "price": 3.18,
-        "score": 9.9,
+        "price": 3.51,
+        "score": 8.5,
         "weight": "60%"
       },
       "diesel": {
-        "price": 4.31,
-        "score": 8.8,
+        "price": 5.77,
+        "score": 6.7,
         "weight": "40%"
       },
-      "source": "historical data",
-      "updated": "2026-12-11T04:00:16.850803"
+      "source": "EIA API (Gas + Diesel)",
+      "updated": "2026-12-12T03:48:16.580340"
     },
     "infrastructure_funding": {
       "score": 8.9,
@@ -24556,19 +24612,19 @@
       "raw": 7000000000,
       "raw_display": "$7.0B",
       "source": "IIJA hardcoded",
-      "updated": "2026-12-11T04:00:16.850803"
+      "updated": "2026-12-12T03:48:16.580340"
     },
-    "overall_score": 7.3,
+    "overall_score": 6.9,
     "overall_status": "stable",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "fallback",
-      "construction_spending": "fallback",
+      "housing_permits": "FRED API",
+      "construction_spending": "FRED API",
       "migration": "Census API",
-      "construction_employment": "fallback",
-      "input_cost": "historical data",
+      "construction_employment": "FRED API",
+      "input_cost": "EIA API (Gas + Diesel)",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-12-11T04:00:16.850803"
+    "calculated_at": "2026-12-12T03:48:16.580340"
   }
 }

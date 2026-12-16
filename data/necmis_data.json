@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T04:54:05.919720Z",
+  "generated": "2026-12-16T20:05:25.226229Z",
   "summary": {
     "total_opportunities": 1175,
     "total_value_low": 10119560641,
@@ -8,19 +8,19 @@
     "forward_pipeline_display": "$5.8B",
     "pipeline_yoy_pct": -39.9,
     "by_state": {
-      "VT": 44,
-      "NH": 8,
-      "ME": 172,
+      "VT": 43,
+      "NH": 5,
+      "ME": 170,
       "MA": 599,
       "NY": 1,
       "RI": 7,
-      "CT": 345,
+      "CT": 347,
       "PA": 8
     },
     "by_category": {
-      "dot_letting": 1174,
-      "news": 9,
-      "funding": 1
+      "dot_letting": 1172,
+      "news": 5,
+      "funding": 3
     },
     "pipeline_analysis": {
       "project_types": [
@@ -42,7 +42,7 @@
           "value": 5668046584
         },
         "Pavement": {
-          "count": 704,
+          "count": 702,
           "value": 3070042217
         },
         "Safety": {
@@ -122,7 +122,7 @@
           "value": 0
         },
         "NH": {
-          "count": 6,
+          "count": 3,
           "value": 0
         },
         "ME": {
@@ -142,7 +142,7 @@
           "value": 909700000
         },
         "CT": {
-          "count": 344,
+          "count": 345,
           "value": 0
         },
         "PA": {
@@ -175,7 +175,7 @@
             "value": 0
           },
           "Pavement": {
-            "count": 6,
+            "count": 3,
             "value": 0
           },
           "Safety": {
@@ -265,7 +265,7 @@
             "value": 0
           },
           "Pavement": {
-            "count": 340,
+            "count": 341,
             "value": 0
           },
           "Safety": {
@@ -16156,63 +16156,6 @@
       ]
     },
     {
-      "id": "4cb8d2787a4a",
-      "state": "NH",
-      "project_id": null,
-      "description": "Concord Bids: Consultant Services1 BidRFQuE 01-27 Engineering Services, HVAC System Replacement - Concord Public LibraryThe City of Concord, New Hampshire invites qualified engineering firms to submit Statements of",
-      "cost_low": null,
-      "cost_high": null,
-      "cost_display": "See Bid Docs",
-      "ad_date": null,
-      "let_date": null,
-      "project_type": "Pavement",
-      "location": "Concord Bids",
-      "district": null,
-      "url": "https://www.concordnh.gov/Bids.aspx",
-      "source": "Concord Bids Municipal",
-      "business_lines": [
-        "ready_mix"
-      ]
-    },
-    {
-      "id": "6a8c3f6d15fa",
-      "state": "NH",
-      "project_id": null,
-      "description": "Concord Bids: B14-27 Pump Station No. 4 DemolitionSeparate sealed Bids for the construction of Pump Station No. 4 Demolition Project. The project includes demolition of water piping, pumps, chemical feed systems, a",
-      "cost_low": null,
-      "cost_high": null,
-      "cost_display": "See Bid Docs",
-      "ad_date": null,
-      "let_date": null,
-      "project_type": "Pavement",
-      "location": "Concord Bids",
-      "district": null,
-      "url": "https://www.concordnh.gov/Bids.aspx",
-      "source": "Concord Bids Municipal",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "6a8c3f6d15fa",
-      "state": "NH",
-      "project_id": null,
-      "description": "Concord Bids: B14-27 Pump Station No. 4 DemolitionSeparate sealed Bids for the construction of Pump Station No. 4 Demolition Project. The project includes demolition of water piping, pumps, chemical feed systems, a",
-      "cost_low": null,
-      "cost_high": null,
-      "cost_display": "See Bid Docs",
-      "ad_date": null,
-      "let_date": null,
-      "project_type": "Pavement",
-      "location": "Concord Bids",
-      "district": null,
-      "url": "https://www.concordnh.gov/Bids.aspx",
-      "source": "Concord Bids Municipal",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
       "id": "ff6cc90f9923",
       "state": "VT",
       "source": "VTrans",
@@ -17402,6 +17345,27 @@
       "url": "https://contractsqanda.dot.ct.gov/Proposals.aspx",
       "source": "CTDOT Q&A",
       "business_lines": [
+        "hma"
+      ]
+    },
+    {
+      "id": "85cdfe08fa26",
+      "state": "CT",
+      "project_id": "0174-0490",
+      "description": "High Friction Surface Treatment On State Roads In District 4",
+      "cost_low": null,
+      "cost_high": null,
+      "cost_display": "See Bid Docs",
+      "ad_date": null,
+      "let_date": "2027-01-13",
+      "fiscal_year": "FY2027",
+      "project_type": "Pavement",
+      "location": "ct 4",
+      "district": null,
+      "url": "https://contractsqanda.dot.ct.gov/Proposals.aspx",
+      "source": "CTDOT Q&A",
+      "business_lines": [
+        "highway",
         "hma"
       ]
     },
@@ -24276,15 +24240,29 @@
   ],
   "news": [
     {
-      "id": "57dd90caa149",
-      "title": "High schools Tuesday: Gorham boys basketball gets past Biddeford",
-      "summary": "Brandon Levesque and Caden Gowler pace the Rams.",
-      "url": "https://www.pressherald.com/2026/12/15/high-schools-tuesday-gorham-boys-basketball-gets-past-biddeford/",
+      "id": "1fd5f80bbc75",
+      "title": "Portland\u2019s municipal organist gives his final concert on the Kotzschmar Organ",
+      "summary": "James Kennerley, who has been the city's municipal organist since 2017, will perform a Christmas concert on the famed organ Dec. 22.",
+      "url": "https://www.pressherald.com/2026/12/16/portlands-municipal-organist-gives-his-final-concert-on-the-kotzschmar-organ/",
       "source": "Portland Press Herald",
       "state": "ME",
       "date": "2026-12-16",
       "category": "news",
-      "priority": "high",
+      "priority": "medium",
+      "business_lines": [
+        "hma"
+      ]
+    },
+    {
+      "id": "7913d3443a3e",
+      "title": "Poland Spring permit renewed amid drought concerns",
+      "summary": "Poland Spring can extract more than 105 million gallons of water annually from its Cold Spring property.",
+      "url": "https://www.bangordailynews.com/2026/12/16/central-maine/central-maine-government/poland-spring-permit-renewed-drought-concerns/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-16",
+      "category": "funding",
+      "priority": "medium",
       "business_lines": [
         "highway"
       ]
@@ -24304,6 +24282,20 @@
       ]
     },
     {
+      "id": "405074b44800",
+      "title": "Danbury police will deploy drones as \u2018first responders\u2019",
+      "summary": "Danbury approved funding for a drone program as part of a broader $3.8M contract with public safety technology maker Axon Enterprise.",
+      "url": "https://ctmirror.org/2026/12/16/danbury-police-will-deploy-drones-as-first-responders/",
+      "source": "CT Mirror",
+      "state": "CT",
+      "date": "2026-12-16",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
       "id": "c5f1a30fc8ea",
       "title": "Vermont\u2019s merger committees already have a roadmap",
       "summary": "The voluntary merger process gives communities a chance to determine their own future. What they accomplish may determine how long the process stays voluntary.\nRead the story on VTDigger here:  Vermont\u2019s merger committees already have a roadmap.",
@@ -24313,48 +24305,6 @@
       "date": "2026-12-15",
       "category": "news",
       "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "a0d4a4d09daf",
-      "title": "2 hurt when tractor-trailer sideswipes vehicles, dumps load on Livermore bridge on Route 4, officials say",
-      "summary": "The bridge over the Androscoggin River was closed to all but tractor-trailers and school buses Tuesday afternoon.",
-      "url": "https://www.pressherald.com/2026/12/15/2-hurt-when-tractor-trailer-sideswipes-vehicles-dumps-load-on-livermore-bridge-on-route-4-officials-say/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-15",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "7cf1026fc61b",
-      "title": "Biddeford overtakes Cheverus in Varsity Maine girls basketball poll",
-      "summary": "A decisive win over another top-five team pushed the Tigers past the Stags into the top spot in the rankings.",
-      "url": "https://www.pressherald.com/2026/12/15/biddeford-overtakes-cheverus-in-varsity-maine-girls-basketball-poll/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-15",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "dd7310a5c9d1",
-      "title": "California governor\u2019s mass clemency bid hits a snag at the state Supreme Court",
-      "summary": "Outgoing California Gov. Gavin Newsom\u2019s push to commute the sentences of all 548 people on the state\u2019s death row \u2014 a move that would mark the largest mass clemency in American history \u2014 has run into a last-minute snag at the state\u2019s Supreme Court, creating what legal experts say is an unprecedented",
-      "url": "https://www.bangordailynews.com/2026/12/15/nation/california-governors-mass-clemency-bid-hits-a-snag-at-the-state-supreme-court/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-15",
-      "category": "news",
-      "priority": "high",
       "business_lines": [
         "highway"
       ]
@@ -24388,20 +24338,6 @@
       ]
     },
     {
-      "id": "fe83cbc48676",
-      "title": "Connecting the dots on Vermont\u2019s changing health care system",
-      "summary": "VTDigger strives to bring you the most up-to-date information about changes to insurance, Medicaid and hospital costs.\nRead the story on VTDigger here:  Connecting the dots on Vermont\u2019s changing health care system.",
-      "url": "https://vtdigger.org/2026/12/13/connecting-the-dots-on-vermonts-changing-health-care-system/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-13",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
       "id": "6fa1b662a76e",
       "title": "Bill Would Study Forest Carbon Capture and Development of AI Data Centers",
       "summary": "A study of New Hampshire's private forests being used to offset carbon emissions and how they could be used by AI data centers is part of a bill that legislators will consider in the coming year.\nThe post Bill Would Study Forest Carbon Capture and Development of AI Data Centers appeared first on InD",
@@ -24419,12 +24355,12 @@
   "market_health": {
     "dot_pipeline": {
       "score": 10,
-      "trend": "down",
+      "trend": "stable",
       "action": "Aggressive expansion - strong near-term pipeline",
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-12-16T04:54:05.673376",
+      "updated": "2026-12-16T20:04:49.617021",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24534,24 +24470,24 @@
       }
     },
     "housing_permits": {
-      "score": 6.5,
-      "trend": "stable",
-      "action": "Monitor trends",
-      "raw": 15000,
-      "raw_display": "15,000 units/mo",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-16T04:54:05.673376"
-    },
-    "construction_spending": {
-      "score": 5.0,
+      "score": 4.7,
       "trend": "stable",
       "action": "Selective investment",
-      "raw": 143000,
-      "raw_display": "$143.0B SAAR",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-16T04:54:05.673376"
+      "raw": 8878.070495954398,
+      "raw_display": "8,878 units/mo",
+      "yoy_change": -1.3,
+      "source": "FRED API",
+      "updated": "2026-12-16T20:04:49.617021"
+    },
+    "construction_spending": {
+      "score": 5.6,
+      "trend": "up",
+      "action": "Selective investment",
+      "raw": 149970.0,
+      "raw_display": "$150.0B SAAR",
+      "yoy_change": 4.2,
+      "source": "FRED API",
+      "updated": "2026-12-16T20:04:49.617021"
     },
     "migration": {
       "score": 5.0,
@@ -24561,26 +24497,26 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-12-16T04:54:05.673376"
+      "updated": "2026-12-16T20:04:49.617021"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 875000,
-      "raw_display": "875K workers",
+      "raw": 1010500.0,
+      "raw_display": "1010K workers",
       "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-16T04:54:05.673376"
+      "source": "FRED API",
+      "updated": "2026-12-16T20:04:49.617021"
     },
     "input_cost": {
-      "score": 9.5,
-      "trend": "stable",
+      "score": 8.7,
+      "trend": "up",
       "action": "Lock contracts",
-      "raw_display": "Gas $3.18 | Diesel $4.31",
+      "raw_display": "Gas $3.41 | Diesel $4.31",
       "gasoline": {
-        "price": 3.18,
-        "score": 9.9,
+        "price": 3.41,
+        "score": 8.7,
         "weight": "60%"
       },
       "diesel": {
@@ -24588,8 +24524,8 @@
         "score": 8.8,
         "weight": "40%"
       },
-      "source": "historical data",
-      "updated": "2026-12-16T04:54:05.673376"
+      "source": "EIA API (Gas + Diesel)",
+      "updated": "2026-12-16T20:04:49.617021"
     },
     "infrastructure_funding": {
       "score": 8.9,
@@ -24598,19 +24534,19 @@
       "raw": 7000000000,
       "raw_display": "$7.0B",
       "source": "IIJA hardcoded",
-      "updated": "2026-12-16T04:54:05.673376"
+      "updated": "2026-12-16T20:04:49.617021"
     },
-    "overall_score": 7.3,
+    "overall_score": 7.0,
     "overall_status": "stable",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "fallback",
-      "construction_spending": "fallback",
+      "housing_permits": "FRED API",
+      "construction_spending": "FRED API",
       "migration": "Census API",
-      "construction_employment": "fallback",
-      "input_cost": "historical data",
+      "construction_employment": "FRED API",
+      "input_cost": "EIA API (Gas + Diesel)",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-12-16T04:54:05.673376"
+    "calculated_at": "2026-12-16T20:04:49.617021"
   }
 }

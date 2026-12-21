@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-20T15:55:05.436398Z",
+  "generated": "2026-12-21T19:59:15.539692Z",
   "summary": {
-    "total_opportunities": 1173,
+    "total_opportunities": 1174,
     "total_value_low": 10119560641,
     "total_value_high": 14503131073,
     "forward_pipeline": 5815634470.0,
@@ -10,7 +10,7 @@
     "by_state": {
       "VT": 45,
       "NH": 3,
-      "ME": 168,
+      "ME": 172,
       "MA": 599,
       "NY": 1,
       "RI": 7,
@@ -19,8 +19,8 @@
     },
     "by_category": {
       "dot_letting": 1171,
-      "news": 3,
-      "funding": 2
+      "news": 6,
+      "funding": 3
     },
     "pipeline_analysis": {
       "project_types": [
@@ -24220,6 +24220,62 @@
   ],
   "news": [
     {
+      "id": "d96ab875c7be",
+      "title": "Scarborough Town Council leans toward closing Scottow Hill Road",
+      "summary": "The council on Jan. 6 will make a final decision on whether to replace the failed culverts or restore the brook and close the road.",
+      "url": "https://www.pressherald.com/2026/12/21/scarborough-town-council-leans-towards-closing-scottow-hill-road/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-21",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "7f35e50d2aac",
+      "title": "It\u2019s up to Maine towns to restrict where sex offenders can live. Many don\u2019t.",
+      "summary": "Municipalities can choose to adopt ordinances that prevent sex offenders from living within 750 feet of schools and parks.",
+      "url": "https://www.pressherald.com/2026/12/21/its-up-to-maine-towns-to-restrict-where-sex-offenders-can-live-many-dont/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-21",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "007d4a9a42b7",
+      "title": "Americans keep traveling despite a costly year for flights and road trips",
+      "summary": "Holiday travel demand within the U.S. is expected to hold up at the end of a bumpy year for the travel industry and travelers alike. AAA projects nearly 121.5 million people will travel at least 50 miles (80 kilometers) from home between Wednesday and Jan. 3, about 60,000 fewer than the record numbe",
+      "url": "https://www.bangordailynews.com/2026/12/21/nation/americans-keep-traveling-despite-a-costly-year-for-flights-and-road-trips/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-21",
+      "category": "funding",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "9198bb0def02",
+      "title": "Actor Lance Henriksen, star of \u2018Millennium\u2019 and \u2018Aliens,\u2019 dies at 86",
+      "summary": "SALT LAKE CITY (AP) \u2014 Lance Henriksen, the intense and versatile character actor with a gravelly voice and sunken cheeks known for playing the android Bishop in several \u201cAlien\u201d movies, an LAPD homicide detective in \u201cThe Terminator\u201d and a former FBI agent in the series \u201cMillennium,\u201d has died. He was",
+      "url": "https://www.bangordailynews.com/2026/12/21/nation/actor-lance-henriksen-star-of-millennium-and-aliens-dies-at-86/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-21",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "aggregates"
+      ]
+    },
+    {
       "id": "9818cf0eb501",
       "title": "State to roll out pilot program to explore renewable diesel fuel",
       "summary": "A new pilot program aims to test the viability of bringing renewable diesel to Vermont companies and municipalities.\nRead the story on VTDigger here:  State to roll out pilot program to explore renewable diesel fuel.",
@@ -24293,12 +24349,12 @@
   "market_health": {
     "dot_pipeline": {
       "score": 10,
-      "trend": "down",
+      "trend": "stable",
       "action": "Aggressive expansion - strong near-term pipeline",
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-12-20T15:55:05.198486",
+      "updated": "2026-12-21T19:59:07.525210",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24408,24 +24464,24 @@
       }
     },
     "housing_permits": {
-      "score": 6.5,
-      "trend": "stable",
-      "action": "Monitor trends",
-      "raw": 15000,
-      "raw_display": "15,000 units/mo",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-20T15:55:05.198486"
-    },
-    "construction_spending": {
-      "score": 5.0,
+      "score": 4.7,
       "trend": "stable",
       "action": "Selective investment",
-      "raw": 143000,
-      "raw_display": "$143.0B SAAR",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-20T15:55:05.198486"
+      "raw": 8878.070495954398,
+      "raw_display": "8,878 units/mo",
+      "yoy_change": -1.3,
+      "source": "FRED API",
+      "updated": "2026-12-21T19:59:07.525210"
+    },
+    "construction_spending": {
+      "score": 5.6,
+      "trend": "up",
+      "action": "Selective investment",
+      "raw": 149970.0,
+      "raw_display": "$150.0B SAAR",
+      "yoy_change": 4.2,
+      "source": "FRED API",
+      "updated": "2026-12-21T19:59:07.525210"
     },
     "migration": {
       "score": 5.0,
@@ -24435,35 +24491,35 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-12-20T15:55:05.198486"
+      "updated": "2026-12-21T19:59:07.525210"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 875000,
-      "raw_display": "875K workers",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-20T15:55:05.198486"
+      "raw": 997499.9999999999,
+      "raw_display": "997K workers",
+      "yoy_change": -0.2,
+      "source": "FRED API",
+      "updated": "2026-12-21T19:59:07.525210"
     },
     "input_cost": {
-      "score": 9.5,
-      "trend": "stable",
+      "score": 7.9,
+      "trend": "up",
       "action": "Lock contracts",
-      "raw_display": "Gas $3.18 | Diesel $4.31",
+      "raw_display": "Gas $3.41 | Diesel $5.64",
       "gasoline": {
-        "price": 3.18,
-        "score": 9.9,
+        "price": 3.41,
+        "score": 8.7,
         "weight": "60%"
       },
       "diesel": {
-        "price": 4.31,
-        "score": 8.8,
+        "price": 5.64,
+        "score": 6.8,
         "weight": "40%"
       },
-      "source": "historical data",
-      "updated": "2026-12-20T15:55:05.198486"
+      "source": "EIA API (Gas + Diesel)",
+      "updated": "2026-12-21T19:59:07.525210"
     },
     "infrastructure_funding": {
       "score": 8.9,
@@ -24472,19 +24528,19 @@
       "raw": 7000000000,
       "raw_display": "$7.0B",
       "source": "IIJA hardcoded",
-      "updated": "2026-12-20T15:55:05.198486"
+      "updated": "2026-12-21T19:59:07.525210"
     },
-    "overall_score": 7.3,
+    "overall_score": 6.9,
     "overall_status": "stable",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "fallback",
-      "construction_spending": "fallback",
+      "housing_permits": "FRED API",
+      "construction_spending": "FRED API",
       "migration": "Census API",
-      "construction_employment": "fallback",
-      "input_cost": "historical data",
+      "construction_employment": "FRED API",
+      "input_cost": "EIA API (Gas + Diesel)",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-12-20T15:55:05.198486"
+    "calculated_at": "2026-12-21T19:59:07.525210"
   }
 }

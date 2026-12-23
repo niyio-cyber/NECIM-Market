@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-22T17:47:25.732285Z",
+  "generated": "2026-12-23T17:39:24.368969Z",
   "summary": {
-    "total_opportunities": 1171,
+    "total_opportunities": 1174,
     "total_value_low": 10119560641,
     "total_value_high": 14503131073,
     "forward_pipeline": 5815634470.0,
     "forward_pipeline_display": "$5.8B",
     "pipeline_yoy_pct": -39.9,
     "by_state": {
-      "VT": 42,
+      "VT": 43,
       "NH": 3,
-      "ME": 172,
-      "MA": 599,
+      "ME": 169,
+      "MA": 600,
       "NY": 1,
       "RI": 7,
-      "CT": 344,
+      "CT": 345,
       "PA": 8
     },
     "by_category": {
-      "dot_letting": 1171,
-      "news": 5,
-      "funding": 0
+      "dot_letting": 1172,
+      "news": 2,
+      "funding": 2
     },
     "pipeline_analysis": {
       "project_types": [
@@ -42,7 +42,7 @@
           "value": 5668046584
         },
         "Pavement": {
-          "count": 702,
+          "count": 703,
           "value": 3070042217
         },
         "Safety": {
@@ -142,7 +142,7 @@
           "value": 909700000
         },
         "CT": {
-          "count": 344,
+          "count": 345,
           "value": 0
         },
         "PA": {
@@ -265,7 +265,7 @@
             "value": 0
           },
           "Pavement": {
-            "count": 341,
+            "count": 342,
             "value": 0
           },
           "Safety": {
@@ -17168,6 +17168,26 @@
       "project_type": "Bridge"
     },
     {
+      "id": "3f5ffcdcc73f",
+      "state": "CT",
+      "project_id": "0034-0365",
+      "description": "2027 Pavement Preservation Program - Ultra-Thin Bonded Overlay on I-84",
+      "cost_low": null,
+      "cost_high": null,
+      "cost_display": "See Bid Docs",
+      "ad_date": null,
+      "let_date": "2027-01-13",
+      "fiscal_year": "FY2027",
+      "project_type": "Pavement",
+      "location": "I-84",
+      "district": null,
+      "url": "https://contractsqanda.dot.ct.gov/Proposals.aspx",
+      "source": "CTDOT Q&A",
+      "business_lines": [
+        "hma"
+      ]
+    },
+    {
       "id": "95a584d234e6",
       "state": "CT",
       "project_id": "0105-0217",
@@ -17196,7 +17216,7 @@
       "cost_high": null,
       "cost_display": "See Bid Docs",
       "ad_date": null,
-      "let_date": "2026-12-23",
+      "let_date": "2027-01-27",
       "fiscal_year": "FY2027",
       "project_type": "Bridge",
       "location": null,
@@ -24220,27 +24240,27 @@
   ],
   "news": [
     {
-      "id": "4e0a356e8e81",
-      "title": "New construction Falmouth home stands out for its craftsmanship and thoughtful design",
-      "summary": "The five-bedroom home on Blackstrap Road pairs warm wood finishes and custom built-ins with a kitchen built for gathering, a finished walkout level and easy access to Highland Lake.",
-      "url": "https://www.pressherald.com/2026/12/22/new-construction-falmouth-home-stands-out-for-its-craftsmanship-and-thoughtful-design/",
-      "source": "Portland Press Herald",
+      "id": "8b101aeec9b0",
+      "title": "An AP reporter describes the toll fentanyl has taken on New Mexico amid questions over DEA tactics",
+      "summary": "ESPANOLA, N.M. (AP) \u2014 Jim Mustian reported and co-wrote an Associated Press story that revealed the U.S. Drug Enforcement Administration permitted at least 1.4 million fentanyl pills to be distributed in New Mexico as part of an effort to build bigger federal prosecutions against traffickers. Mustia",
+      "url": "https://www.bangordailynews.com/2026/12/23/nation/an-ap-reporter-describes-the-toll-fentanyl-has-taken-on-new-mexico-amid-questions-over-dea-tactics/",
+      "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-22",
-      "category": "news",
+      "date": "2026-12-23",
+      "category": "funding",
       "priority": "medium",
       "business_lines": [
-        "highway"
+        "ready_mix"
       ]
     },
     {
-      "id": "b0bedb5d2ce6",
-      "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages",
-      "summary": "SEATTLE (AP) \u2014 Transportation officials prepared the nation\u2019s airports and highways for severe weather Tuesday as storms threatened to disrupt holiday travel, and people around Seattle endured extended power outages that could make for a dark, cold Christmas. The surprise snowstorm that brought Seat",
-      "url": "https://www.bangordailynews.com/2026/12/22/nation/severe-storms-threaten-to-snarl-holiday-travel-as-seattle-faces-lingering-power-outages/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-22",
+      "id": "9b2aa926c153",
+      "title": "Music legend dies at 55",
+      "summary": "Tragedy Khadafi, a pioneering Queensbridge rapper whose collaborators included Nas and Mobb Deep, has died at age 55.",
+      "url": "https://www.masslive.com/entertainment/2026/12/music-legend-dies-at-55.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-23",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -24248,29 +24268,15 @@
       ]
     },
     {
-      "id": "4f46d5ba846f",
-      "title": "Knox County OKs budget with 16% increase despite pleas from municipal leaders",
-      "summary": "Municipal leaders had pled with Knox County officials to reconsider the tax hike.",
-      "url": "https://www.bangordailynews.com/2026/12/22/midcoast/midcoast-government/maine-knox-county-2027-budget-16-percent-increase/",
-      "source": "Bangor Daily News",
-      "state": "ME",
+      "id": "ab626d1b5e46",
+      "title": "Mail package bomber loses bid for release after almost three decades in prison",
+      "summary": "A federal judge rejected a bid by the killer of a teen in an explosion that took place in Fair Haven in 1998.\nRead the story on VTDigger here:  Mail package bomber loses bid for release after almost three decades in prison.",
+      "url": "https://vtdigger.org/2026/12/22/mail-package-bomber-loses-bid-for-release-after-almost-three-decades-in-prison/",
+      "source": "VTDigger",
+      "state": "VT",
       "date": "2026-12-22",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "d8b9a01cb27d",
-      "title": "Tractor-trailer crashes after losing control on slushy Maine road",
-      "summary": "The driver began to slide out at a curve but overcorrected, causing the tractor-trailer to jackknife.",
-      "url": "https://www.bangordailynews.com/2026/12/22/central-maine/central-maine-police-courts/new-sharon-maine-mile-hill-road-tractor-trailer-crash-slush/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-22",
-      "category": "news",
-      "priority": "medium",
+      "category": "funding",
+      "priority": "high",
       "business_lines": [
         "highway"
       ]
@@ -24298,7 +24304,7 @@
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-12-22T17:47:25.358387",
+      "updated": "2026-12-23T17:39:13.347220",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24408,24 +24414,24 @@
       }
     },
     "housing_permits": {
-      "score": 6.5,
-      "trend": "stable",
-      "action": "Monitor trends",
-      "raw": 15000,
-      "raw_display": "15,000 units/mo",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-22T17:47:25.358387"
+      "score": 9.7,
+      "trend": "up",
+      "action": "Ready-mix expansion opportunity",
+      "raw": 9300.8193720902,
+      "raw_display": "9,301 units/mo",
+      "yoy_change": 23.4,
+      "source": "FRED API",
+      "updated": "2026-12-23T17:39:13.347220"
     },
     "construction_spending": {
-      "score": 5.0,
-      "trend": "stable",
+      "score": 5.6,
+      "trend": "up",
       "action": "Selective investment",
-      "raw": 143000,
-      "raw_display": "$143.0B SAAR",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-22T17:47:25.358387"
+      "raw": 149970.0,
+      "raw_display": "$150.0B SAAR",
+      "yoy_change": 4.2,
+      "source": "FRED API",
+      "updated": "2026-12-23T17:39:13.347220"
     },
     "migration": {
       "score": 5.0,
@@ -24435,35 +24441,35 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-12-22T17:47:25.358387"
+      "updated": "2026-12-23T17:39:13.347220"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 875000,
-      "raw_display": "875K workers",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-22T17:47:25.358387"
+      "raw": 997499.9999999999,
+      "raw_display": "997K workers",
+      "yoy_change": -0.2,
+      "source": "FRED API",
+      "updated": "2026-12-23T17:39:13.347220"
     },
     "input_cost": {
-      "score": 9.5,
-      "trend": "stable",
+      "score": 8.1,
+      "trend": "up",
       "action": "Lock contracts",
-      "raw_display": "Gas $3.18 | Diesel $4.31",
+      "raw_display": "Gas $3.33 | Diesel $5.40",
       "gasoline": {
-        "price": 3.18,
-        "score": 9.9,
+        "price": 3.33,
+        "score": 8.8,
         "weight": "60%"
       },
       "diesel": {
-        "price": 4.31,
-        "score": 8.8,
+        "price": 5.4,
+        "score": 7.0,
         "weight": "40%"
       },
-      "source": "historical data",
-      "updated": "2026-12-22T17:47:25.358387"
+      "source": "EIA API (Gas + Diesel)",
+      "updated": "2026-12-23T17:39:13.347220"
     },
     "infrastructure_funding": {
       "score": 8.9,
@@ -24472,19 +24478,19 @@
       "raw": 7000000000,
       "raw_display": "$7.0B",
       "source": "IIJA hardcoded",
-      "updated": "2026-12-22T17:47:25.358387"
+      "updated": "2026-12-23T17:39:13.347220"
     },
-    "overall_score": 7.3,
-    "overall_status": "stable",
+    "overall_score": 7.8,
+    "overall_status": "growth",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "fallback",
-      "construction_spending": "fallback",
+      "housing_permits": "FRED API",
+      "construction_spending": "FRED API",
       "migration": "Census API",
-      "construction_employment": "fallback",
-      "input_cost": "historical data",
+      "construction_employment": "FRED API",
+      "input_cost": "EIA API (Gas + Diesel)",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-12-22T17:47:25.358387"
+    "calculated_at": "2026-12-23T17:39:13.347220"
   }
 }

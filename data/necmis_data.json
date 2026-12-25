@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24T17:29:53.612811Z",
+  "generated": "2026-12-25T17:26:20.747702Z",
   "summary": {
-    "total_opportunities": 1171,
+    "total_opportunities": 1170,
     "total_value_low": 10119560641,
     "total_value_high": 14503131073,
     "forward_pipeline": 5815634470.0,
@@ -9,18 +9,18 @@
     "pipeline_yoy_pct": -39.9,
     "by_state": {
       "VT": 43,
-      "NH": 4,
-      "ME": 170,
-      "MA": 599,
+      "NH": 2,
+      "ME": 171,
+      "MA": 600,
       "NY": 1,
       "RI": 7,
       "CT": 342,
       "PA": 8
     },
     "by_category": {
-      "dot_letting": 1169,
-      "news": 3,
-      "funding": 2
+      "dot_letting": 1167,
+      "news": 4,
+      "funding": 3
     },
     "pipeline_analysis": {
       "project_types": [
@@ -42,7 +42,7 @@
           "value": 5668046584
         },
         "Pavement": {
-          "count": 701,
+          "count": 699,
           "value": 3070042217
         },
         "Safety": {
@@ -122,7 +122,7 @@
           "value": 0
         },
         "NH": {
-          "count": 3,
+          "count": 1,
           "value": 0
         },
         "ME": {
@@ -175,7 +175,7 @@
             "value": 0
           },
           "Pavement": {
-            "count": 3,
+            "count": 1,
             "value": 0
           },
           "Safety": {
@@ -16099,58 +16099,20 @@
       ]
     },
     {
-      "id": "b96156c7035b",
+      "id": "2bd36bd2d6e8",
       "state": "NH",
       "project_id": null,
-      "description": "Manchester Bids: 2600063 Water Works: High Service Distribution System Evaluation and Storage Alternatives AnalysisQuestions:mlee2@manchesternh.gov RFP RFP Due: 01/14/2027By 2:00PM Addendum 1 ",
+      "description": "NHDOT Bid Schedule - Visit portal for current lettings",
       "cost_low": null,
       "cost_high": null,
-      "cost_display": "See Bid Docs",
+      "cost_display": "See Portal",
       "ad_date": null,
       "let_date": null,
-      "project_type": "Pavement",
-      "location": "Manchester Bids",
+      "project_type": null,
+      "location": null,
       "district": null,
-      "url": "https://www.manchesternh.gov/Departments/Purchasing/Bid-Opportunities-and-Results",
-      "source": "Manchester Bids Municipal",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "7f012ea5af37",
-      "state": "NH",
-      "project_id": null,
-      "description": "Manchester Bids: 2600069 Water Works: RFQ FOR COHAS PUMP STATION & LAKE MASSABESIC WTP UPGRADESQuestions: jbouvier@manchesternh.gov. RFQ RFQ Due: 12/17/2026By 2:00PM ",
-      "cost_low": null,
-      "cost_high": null,
-      "cost_display": "See Bid Docs",
-      "ad_date": null,
-      "let_date": null,
-      "project_type": "Pavement",
-      "location": "Manchester Bids",
-      "district": null,
-      "url": "https://www.manchesternh.gov/Departments/Purchasing/Bid-Opportunities-and-Results",
-      "source": "Manchester Bids Municipal",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "49756317a0a2",
-      "state": "NH",
-      "project_id": null,
-      "description": "Manchester Bids: 2600073 Water Works: RFB Timber Harvesting FirepointQuestions: jmoneil@manchesternh.gov RFB RFB Due 1/6/27By 2:00pm ",
-      "cost_low": null,
-      "cost_high": null,
-      "cost_display": "See Bid Docs",
-      "ad_date": null,
-      "let_date": null,
-      "project_type": "Pavement",
-      "location": "Manchester Bids",
-      "district": null,
-      "url": "https://www.manchesternh.gov/Departments/Purchasing/Bid-Opportunities-and-Results",
-      "source": "Manchester Bids Municipal",
+      "url": "https://www.dot.nh.gov/doing-business-nhdot/contractors/invitation-bid",
+      "source": "NHDOT",
       "business_lines": [
         "highway"
       ]
@@ -24179,13 +24141,27 @@
   ],
   "news": [
     {
-      "id": "8d04a36241bc",
-      "title": "Even more overnight closures are coming to Broadway for I-95 bridge work",
-      "summary": "The road will be closed from 8 p.m. to 6 a.m. Sunday through Wednesday.",
-      "url": "https://www.bangordailynews.com/2026/12/24/bangor/bangor-government/bangor-maine-broadway-closures-i95-bridge-work-december-27-30/",
+      "id": "0dadd8b7d308",
+      "title": "Northport breaks ground on new town office",
+      "summary": "The new building, located at 16 Beech Hill Road, will be twice as big as the current one.",
+      "url": "https://www.bangordailynews.com/2026/12/25/midcoast/midcoast-government/northport-maine-new-town-office-joam40zk0w/",
       "source": "Bangor Daily News",
       "state": "ME",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "c587416a4495",
+      "title": "Western Maine bridge believed to have collapsed amid flooding",
+      "summary": "The bridge on Howe Hill Road in the Oxford County town of Greenwood reportedly was washed out by flooding.",
+      "url": "https://www.bangordailynews.com/2026/12/24/central-maine/central-maine-police-courts/greenwood-maine-bridge-collapse/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-25",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -24193,15 +24169,29 @@
       ]
     },
     {
-      "id": "35ae68760954",
-      "title": "Construction of new Bangor YMCA reaches\u00a0halfway point",
-      "summary": "Once complete, the facility will offer improved exercise facilities, new community resources and more childcare offerings.",
-      "url": "https://www.bangordailynews.com/2026/12/24/bangor/bangor-culture/new-bangor-ymca-construction-halfway-point-joam40zk0w/",
+      "id": "f6655f6e1d41",
+      "title": "CBS and Fox NFL announcers are working for Netflix this Christmas. Here\u2019s why",
+      "summary": "Why are CBS and Fox NFL announcers working for Netflix on Christmas? Here\u2019s how their broadcasting deals work and what fans can expect this holiday.",
+      "url": "https://www.masslive.com/sports/2026/12/why-are-cbs-and-fox-nfl-announcers-calling-christmas-day-games-on-netflix.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-25",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "528b1fc85dce",
+      "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
+      "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing. Ricardo Larrondo Mendoza, 56, and his daughter, Sofia Larrondo Hernandez Mejia, 25, wer",
+      "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated-when-detained/",
       "source": "Bangor Daily News",
       "state": "ME",
       "date": "2026-12-24",
-      "category": "news",
-      "priority": "medium",
+      "category": "funding",
+      "priority": "high",
       "business_lines": [
         "highway"
       ]
@@ -24257,7 +24247,7 @@
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-12-24T17:29:52.977426",
+      "updated": "2026-12-25T17:26:09.772101",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24367,24 +24357,24 @@
       }
     },
     "housing_permits": {
-      "score": 6.5,
-      "trend": "stable",
-      "action": "Monitor trends",
-      "raw": 15000,
-      "raw_display": "15,000 units/mo",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-24T17:29:52.977426"
+      "score": 9.7,
+      "trend": "up",
+      "action": "Ready-mix expansion opportunity",
+      "raw": 9300.8193720902,
+      "raw_display": "9,301 units/mo",
+      "yoy_change": 23.4,
+      "source": "FRED API",
+      "updated": "2026-12-25T17:26:09.772101"
     },
     "construction_spending": {
-      "score": 5.0,
-      "trend": "stable",
+      "score": 5.6,
+      "trend": "up",
       "action": "Selective investment",
-      "raw": 143000,
-      "raw_display": "$143.0B SAAR",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-24T17:29:52.977426"
+      "raw": 149970.0,
+      "raw_display": "$150.0B SAAR",
+      "yoy_change": 4.2,
+      "source": "FRED API",
+      "updated": "2026-12-25T17:26:09.772101"
     },
     "migration": {
       "score": 5.0,
@@ -24394,35 +24384,35 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-12-24T17:29:52.977426"
+      "updated": "2026-12-25T17:26:09.772101"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 875000,
-      "raw_display": "875K workers",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-24T17:29:52.977426"
+      "raw": 997499.9999999999,
+      "raw_display": "997K workers",
+      "yoy_change": -0.2,
+      "source": "FRED API",
+      "updated": "2026-12-25T17:26:09.772101"
     },
     "input_cost": {
-      "score": 9.5,
-      "trend": "stable",
+      "score": 8.1,
+      "trend": "up",
       "action": "Lock contracts",
-      "raw_display": "Gas $3.18 | Diesel $4.31",
+      "raw_display": "Gas $3.33 | Diesel $5.40",
       "gasoline": {
-        "price": 3.18,
-        "score": 9.9,
+        "price": 3.33,
+        "score": 8.8,
         "weight": "60%"
       },
       "diesel": {
-        "price": 4.31,
-        "score": 8.8,
+        "price": 5.4,
+        "score": 7.0,
         "weight": "40%"
       },
-      "source": "historical data",
-      "updated": "2026-12-24T17:29:52.977426"
+      "source": "EIA API (Gas + Diesel)",
+      "updated": "2026-12-25T17:26:09.772101"
     },
     "infrastructure_funding": {
       "score": 8.9,
@@ -24431,19 +24421,19 @@
       "raw": 7000000000,
       "raw_display": "$7.0B",
       "source": "IIJA hardcoded",
-      "updated": "2026-12-24T17:29:52.977426"
+      "updated": "2026-12-25T17:26:09.772101"
     },
-    "overall_score": 7.3,
-    "overall_status": "stable",
+    "overall_score": 7.8,
+    "overall_status": "growth",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "fallback",
-      "construction_spending": "fallback",
+      "housing_permits": "FRED API",
+      "construction_spending": "FRED API",
       "migration": "Census API",
-      "construction_employment": "fallback",
-      "input_cost": "historical data",
+      "construction_employment": "FRED API",
+      "input_cost": "EIA API (Gas + Diesel)",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-12-24T17:29:52.977426"
+    "calculated_at": "2026-12-25T17:26:09.772101"
   }
 }

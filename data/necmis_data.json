@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T18:26:15.566279Z",
+  "generated": "2026-12-30T23:04:38.571118Z",
   "summary": {
     "total_opportunities": 1172,
     "total_value_low": 10119560641,
@@ -8,19 +8,19 @@
     "forward_pipeline_display": "$5.8B",
     "pipeline_yoy_pct": -39.9,
     "by_state": {
-      "VT": 43,
-      "NH": 4,
-      "ME": 168,
-      "MA": 602,
+      "VT": 42,
+      "NH": 3,
+      "ME": 172,
+      "MA": 601,
       "NY": 1,
       "RI": 7,
-      "CT": 342,
+      "CT": 343,
       "PA": 8
     },
     "by_category": {
-      "dot_letting": 1169,
-      "news": 3,
-      "funding": 3
+      "dot_letting": 1170,
+      "news": 5,
+      "funding": 2
     },
     "pipeline_analysis": {
       "project_types": [
@@ -46,7 +46,7 @@
           "value": 3070042217
         },
         "Safety": {
-          "count": 138,
+          "count": 139,
           "value": 959896527
         },
         "Other": {
@@ -142,7 +142,7 @@
           "value": 909700000
         },
         "CT": {
-          "count": 342,
+          "count": 343,
           "value": 0
         },
         "PA": {
@@ -269,7 +269,7 @@
             "value": 0
           },
           "Safety": {
-            "count": 0,
+            "count": 1,
             "value": 0
           },
           "Other": {
@@ -17188,6 +17188,26 @@
       ]
     },
     {
+      "id": "e76d6a89a2e7",
+      "state": "CT",
+      "project_id": "0042-0328",
+      "description": "I-84 SIGN AND SIGN SUPPORT REPLACEMENT WITH EXIT RENUMBERING",
+      "cost_low": null,
+      "cost_high": null,
+      "cost_display": "See Bid Docs",
+      "ad_date": null,
+      "let_date": "2027-01-27",
+      "fiscal_year": "FY2027",
+      "project_type": "Safety",
+      "location": "I-84",
+      "district": null,
+      "url": "https://contractsqanda.dot.ct.gov/Proposals.aspx",
+      "source": "CTDOT Q&A",
+      "business_lines": [
+        "ready_mix"
+      ]
+    },
+    {
       "id": "95a584d234e6",
       "state": "CT",
       "project_id": "0105-0217",
@@ -24179,13 +24199,13 @@
   ],
   "news": [
     {
-      "id": "0f04954187c3",
-      "title": "In praise of those who make Springfield work | Shane Dillon",
-      "summary": "In praise of the people who make up the backbone of our municipal government.",
-      "url": "https://www.masslive.com/opinion/2026/12/in-praise-of-those-who-make-springfield-work-shane-dillon.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-29",
+      "id": "6bd4057f089d",
+      "title": "Maine Beer Co. founder tapped to lead economic development agency",
+      "summary": "Dan Kleban is nominated to become commissioner of the Maine Department of Economic and Community Development under Gov.-elect Hannah Pingree.",
+      "url": "https://www.pressherald.com/2026/12/30/maine-beer-co-founder-tapped-to-lead-economic-development-agency/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-30",
       "category": "news",
       "priority": "medium",
       "business_lines": [
@@ -24193,13 +24213,27 @@
       ]
     },
     {
-      "id": "fc83dc5ce0a1",
-      "title": "City manager backs tax break for 74 new Worcester apartments",
-      "summary": "Worcester City Manager Eric Batista is proposing an $833K tax break for a 74-unit apartment development on Chandler and Irving Streets.",
-      "url": "https://www.masslive.com/centralmass/2026/12/worcester-city-manager-seeks-833k-tax-break-for-74-chandler-street-apartments.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-29",
+      "id": "2ebb228212e1",
+      "title": "Some Mainers say life is getting worse. What are local leaders doing about it?",
+      "summary": "Polling data found that 38% of Mainers said life is getting somewhat worse or much worse. Municipal leaders want that to change.",
+      "url": "https://www.pressherald.com/2026/12/30/some-mainers-say-life-is-getting-worse-what-are-local-leaders-doing-about-it/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-30",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "2c520c54a720",
+      "title": "Fabled Route 66 inspired songs and road trips. Now it\u2019s won designation as a national historic trail",
+      "summary": "ALBUQUERQUE, N.M. (AP) \u2014 Federal legislation aimed at recognizing and preserving Route 66 \u2014 one of America\u2019s most enduring roadways \u2014 has finally crossed the finish line. President Donald Trump on Wednesday signed a bill designating the Mother Road as a national historic trail, just as the route mar",
+      "url": "https://www.bangordailynews.com/2026/12/30/nation/fabled-route-66-inspired-songs-and-road-trips-now-its-won-designation-as-a-national-historic-trail/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-30",
       "category": "funding",
       "priority": "medium",
       "business_lines": [
@@ -24207,18 +24241,45 @@
       ]
     },
     {
-      "id": "89ac49893d98",
-      "title": "Here\u2019s what we know about a truck crash that killed 41 people in Africa",
-      "summary": "Nigeria recorded another deadly road crash, adding to thousands of fatalities already reported in 2026.",
-      "url": "https://www.masslive.com/news/2026/12/heres-what-we-know-about-a-truck-crash-that-killed-41-people.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-29",
+      "id": "ada138b81363",
+      "title": "Democrats\u2019 promises to get tough on data centers face a big test in booming Texas",
+      "summary": "Texas, the hottest data center market in the United States, is about to test whether the construction boom will continue after voters around the U.S. elected governors promising tougher regulations and artificial intelligence giants keep spending more. Gov.-elect Gina Hinojosa, who will be sworn in",
+      "url": "https://www.bangordailynews.com/2026/12/30/nation/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas/",
+      "source": "Bangor Daily News",
+      "state": "ME",
+      "date": "2026-12-30",
       "category": "news",
       "priority": "medium",
       "business_lines": [
-        "highway",
-        "aggregates"
+        "highway"
+      ]
+    },
+    {
+      "id": "6b5f1e07cb62",
+      "title": "Dylan Bean's performance paces Lunenburg past Northbridge in winter break victory",
+      "summary": "With a sophomore captain, its focus on speed and a team that truly loves the game, Lunenburg boys basketball is set for success early this winter.",
+      "url": "https://www.masslive.com/highschoolsports/2026/12/lunenburgs-dylan-bean-leads-the-blue-knights-as-sophomore-captain-on-young-team.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-30",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "873a516836a5",
+      "title": "How Agawam is connected with the postal system that quietly shaped America",
+      "summary": "The U.S. Postal Service has shaped American infrastructure, culture and community since before the nation's founding. This is how Mass. is part of that history.",
+      "url": "https://www.masslive.com/news/2026/12/how-agawam-is-connected-with-the-postal-system-that-quietly-shaped-america.html",
+      "source": "MassLive",
+      "state": "MA",
+      "date": "2026-12-30",
+      "category": "news",
+      "priority": "high",
+      "business_lines": [
+        "highway"
       ]
     },
     {
@@ -24234,34 +24295,6 @@
       "business_lines": [
         "highway"
       ]
-    },
-    {
-      "id": "16bfcb827ae7",
-      "title": "After decades of restriction, Jericho takes steps to encourage housing and denser development",
-      "summary": "The affluent bedroom community needs more families with kids to move in, and town leaders think zoning changes are one piece of the solution. \nRead the story on VTDigger here:  After decades of restriction, Jericho takes steps to encourage housing and denser development.",
-      "url": "https://vtdigger.org/2026/12/28/after-decades-of-restriction-jericho-takes-steps-to-encourage-housing-and-denser-development/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-28",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "37e64426d0fa",
-      "title": "Bienvenue: I-95 lawsuit expands to include winning bidder",
-      "summary": "Drivers greeted by the Bienvenue signs on I-95 are being welcomed as bystanders in an increasingly bitter dispute over a multi-million real estate deal.\nThe post Bienvenue: I-95 lawsuit expands to include winning bidder appeared first on InDepthNH.org.",
-      "url": "https://indepthnh.org/2026/12/23/bienvenue-i-95-lawsuit-expands-to-include-winning-bidder/",
-      "source": "InDepthNH",
-      "state": "NH",
-      "date": "2026-12-23",
-      "category": "funding",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
     }
   ],
   "market_health": {
@@ -24272,7 +24305,7 @@
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-12-29T18:26:15.048784",
+      "updated": "2026-12-30T23:04:37.964629",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24389,7 +24422,7 @@
       "raw_display": "15,000 units/mo",
       "yoy_change": 0.0,
       "source": "fallback",
-      "updated": "2026-12-29T18:26:15.048784"
+      "updated": "2026-12-30T23:04:37.964629"
     },
     "construction_spending": {
       "score": 5.0,
@@ -24399,7 +24432,7 @@
       "raw_display": "$143.0B SAAR",
       "yoy_change": 0.0,
       "source": "fallback",
-      "updated": "2026-12-29T18:26:15.048784"
+      "updated": "2026-12-30T23:04:37.964629"
     },
     "migration": {
       "score": 5.0,
@@ -24409,7 +24442,7 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-12-29T18:26:15.048784"
+      "updated": "2026-12-30T23:04:37.964629"
     },
     "construction_employment": {
       "score": 5.0,
@@ -24419,7 +24452,7 @@
       "raw_display": "875K workers",
       "yoy_change": 0.0,
       "source": "fallback",
-      "updated": "2026-12-29T18:26:15.048784"
+      "updated": "2026-12-30T23:04:37.964629"
     },
     "input_cost": {
       "score": 9.5,
@@ -24437,7 +24470,7 @@
         "weight": "40%"
       },
       "source": "historical data",
-      "updated": "2026-12-29T18:26:15.048784"
+      "updated": "2026-12-30T23:04:37.964629"
     },
     "infrastructure_funding": {
       "score": 8.9,
@@ -24446,7 +24479,7 @@
       "raw": 7000000000,
       "raw_display": "$7.0B",
       "source": "IIJA hardcoded",
-      "updated": "2026-12-29T18:26:15.048784"
+      "updated": "2026-12-30T23:04:37.964629"
     },
     "overall_score": 7.3,
     "overall_status": "stable",
@@ -24459,6 +24492,6 @@
       "input_cost": "historical data",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-12-29T18:26:15.048784"
+    "calculated_at": "2026-12-30T23:04:37.964629"
   }
 }

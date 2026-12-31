@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30T23:04:38.571118Z",
+  "generated": "2026-12-31T18:17:54.275999Z",
   "summary": {
-    "total_opportunities": 1172,
+    "total_opportunities": 1171,
     "total_value_low": 10119560641,
     "total_value_high": 14503131073,
     "forward_pipeline": 5815634470.0,
@@ -10,8 +10,8 @@
     "by_state": {
       "VT": 42,
       "NH": 3,
-      "ME": 172,
-      "MA": 601,
+      "ME": 168,
+      "MA": 600,
       "NY": 1,
       "RI": 7,
       "CT": 343,
@@ -19,8 +19,8 @@
     },
     "by_category": {
       "dot_letting": 1170,
-      "news": 5,
-      "funding": 2
+      "news": 1,
+      "funding": 1
     },
     "pipeline_analysis": {
       "project_types": [
@@ -24199,83 +24199,13 @@
   ],
   "news": [
     {
-      "id": "6bd4057f089d",
-      "title": "Maine Beer Co. founder tapped to lead economic development agency",
-      "summary": "Dan Kleban is nominated to become commissioner of the Maine Department of Economic and Community Development under Gov.-elect Hannah Pingree.",
-      "url": "https://www.pressherald.com/2026/12/30/maine-beer-co-founder-tapped-to-lead-economic-development-agency/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-30",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "2ebb228212e1",
-      "title": "Some Mainers say life is getting worse. What are local leaders doing about it?",
-      "summary": "Polling data found that 38% of Mainers said life is getting somewhat worse or much worse. Municipal leaders want that to change.",
-      "url": "https://www.pressherald.com/2026/12/30/some-mainers-say-life-is-getting-worse-what-are-local-leaders-doing-about-it/",
-      "source": "Portland Press Herald",
-      "state": "ME",
-      "date": "2026-12-30",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "2c520c54a720",
-      "title": "Fabled Route 66 inspired songs and road trips. Now it\u2019s won designation as a national historic trail",
-      "summary": "ALBUQUERQUE, N.M. (AP) \u2014 Federal legislation aimed at recognizing and preserving Route 66 \u2014 one of America\u2019s most enduring roadways \u2014 has finally crossed the finish line. President Donald Trump on Wednesday signed a bill designating the Mother Road as a national historic trail, just as the route mar",
-      "url": "https://www.bangordailynews.com/2026/12/30/nation/fabled-route-66-inspired-songs-and-road-trips-now-its-won-designation-as-a-national-historic-trail/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-30",
-      "category": "funding",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "ada138b81363",
-      "title": "Democrats\u2019 promises to get tough on data centers face a big test in booming Texas",
-      "summary": "Texas, the hottest data center market in the United States, is about to test whether the construction boom will continue after voters around the U.S. elected governors promising tougher regulations and artificial intelligence giants keep spending more. Gov.-elect Gina Hinojosa, who will be sworn in",
-      "url": "https://www.bangordailynews.com/2026/12/30/nation/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas/",
-      "source": "Bangor Daily News",
-      "state": "ME",
-      "date": "2026-12-30",
-      "category": "news",
-      "priority": "medium",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "6b5f1e07cb62",
-      "title": "Dylan Bean's performance paces Lunenburg past Northbridge in winter break victory",
-      "summary": "With a sophomore captain, its focus on speed and a team that truly loves the game, Lunenburg boys basketball is set for success early this winter.",
-      "url": "https://www.masslive.com/highschoolsports/2026/12/lunenburgs-dylan-bean-leads-the-blue-knights-as-sophomore-captain-on-young-team.html",
+      "id": "9bd16a5276a6",
+      "title": "\u2018Bridgerton\u2019 sets season 5 premiere date \u2014 see when the beloved Netflix series returns",
+      "summary": "Netflix has announced the 'Bridgerton' season 5 premiere date",
+      "url": "https://www.masslive.com/entertainment/2026/12/bridgerton-sets-season-5-premiere-date-see-when-the-beloved-netflix-series-returns.html",
       "source": "MassLive",
       "state": "MA",
-      "date": "2026-12-30",
-      "category": "news",
-      "priority": "high",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "873a516836a5",
-      "title": "How Agawam is connected with the postal system that quietly shaped America",
-      "summary": "The U.S. Postal Service has shaped American infrastructure, culture and community since before the nation's founding. This is how Mass. is part of that history.",
-      "url": "https://www.masslive.com/news/2026/12/how-agawam-is-connected-with-the-postal-system-that-quietly-shaped-america.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "news",
       "priority": "high",
       "business_lines": [
@@ -24305,7 +24235,7 @@
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-12-30T23:04:37.964629",
+      "updated": "2026-12-31T18:17:39.092034",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24415,24 +24345,24 @@
       }
     },
     "housing_permits": {
-      "score": 6.5,
-      "trend": "stable",
-      "action": "Monitor trends",
-      "raw": 15000,
-      "raw_display": "15,000 units/mo",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-30T23:04:37.964629"
+      "score": 9.7,
+      "trend": "up",
+      "action": "Ready-mix expansion opportunity",
+      "raw": 9300.8193720902,
+      "raw_display": "9,301 units/mo",
+      "yoy_change": 23.4,
+      "source": "FRED API",
+      "updated": "2026-12-31T18:17:39.092034"
     },
     "construction_spending": {
-      "score": 5.0,
-      "trend": "stable",
+      "score": 5.6,
+      "trend": "up",
       "action": "Selective investment",
-      "raw": 143000,
-      "raw_display": "$143.0B SAAR",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-30T23:04:37.964629"
+      "raw": 149970.0,
+      "raw_display": "$150.0B SAAR",
+      "yoy_change": 4.2,
+      "source": "FRED API",
+      "updated": "2026-12-31T18:17:39.092034"
     },
     "migration": {
       "score": 5.0,
@@ -24442,35 +24372,35 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-12-30T23:04:37.964629"
+      "updated": "2026-12-31T18:17:39.092034"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 875000,
-      "raw_display": "875K workers",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-30T23:04:37.964629"
+      "raw": 997499.9999999999,
+      "raw_display": "997K workers",
+      "yoy_change": -0.2,
+      "source": "FRED API",
+      "updated": "2026-12-31T18:17:39.092034"
     },
     "input_cost": {
-      "score": 9.5,
-      "trend": "stable",
+      "score": 8.1,
+      "trend": "up",
       "action": "Lock contracts",
-      "raw_display": "Gas $3.18 | Diesel $4.31",
+      "raw_display": "Gas $3.30 | Diesel $5.37",
       "gasoline": {
-        "price": 3.18,
-        "score": 9.9,
+        "price": 3.3,
+        "score": 8.8,
         "weight": "60%"
       },
       "diesel": {
-        "price": 4.31,
-        "score": 8.8,
+        "price": 5.37,
+        "score": 7.0,
         "weight": "40%"
       },
-      "source": "historical data",
-      "updated": "2026-12-30T23:04:37.964629"
+      "source": "EIA API (Gas + Diesel)",
+      "updated": "2026-12-31T18:17:39.092034"
     },
     "infrastructure_funding": {
       "score": 8.9,
@@ -24479,19 +24409,19 @@
       "raw": 7000000000,
       "raw_display": "$7.0B",
       "source": "IIJA hardcoded",
-      "updated": "2026-12-30T23:04:37.964629"
+      "updated": "2026-12-31T18:17:39.092034"
     },
-    "overall_score": 7.3,
-    "overall_status": "stable",
+    "overall_score": 7.8,
+    "overall_status": "growth",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "fallback",
-      "construction_spending": "fallback",
+      "housing_permits": "FRED API",
+      "construction_spending": "FRED API",
       "migration": "Census API",
-      "construction_employment": "fallback",
-      "input_cost": "historical data",
+      "construction_employment": "FRED API",
+      "input_cost": "EIA API (Gas + Diesel)",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-12-30T23:04:37.964629"
+    "calculated_at": "2026-12-31T18:17:39.092034"
   }
 }

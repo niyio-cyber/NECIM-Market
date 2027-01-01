@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-31T18:20:20.725069Z",
+  "generated": "2027-01-01T18:37:27.831152Z",
   "summary": {
-    "total_opportunities": 1171,
+    "total_opportunities": 1170,
     "total_value_low": 10119560641,
     "total_value_high": 14503131073,
     "forward_pipeline": 5815634470.0,
     "forward_pipeline_display": "$5.8B",
     "pipeline_yoy_pct": -39.9,
     "by_state": {
-      "VT": 42,
-      "NH": 3,
-      "ME": 168,
-      "MA": 600,
+      "VT": 41,
+      "NH": 4,
+      "ME": 170,
+      "MA": 599,
       "NY": 1,
       "RI": 7,
       "CT": 343,
@@ -19,8 +19,8 @@
     },
     "by_category": {
       "dot_letting": 1170,
-      "news": 1,
-      "funding": 1
+      "news": 3,
+      "funding": 0
     },
     "pipeline_analysis": {
       "project_types": [
@@ -24199,28 +24199,42 @@
   ],
   "news": [
     {
-      "id": "9bd16a5276a6",
-      "title": "\u2018Bridgerton\u2019 sets season 5 premiere date \u2014 see when the beloved Netflix series returns",
-      "summary": "Netflix has announced the 'Bridgerton' season 5 premiere date",
-      "url": "https://www.masslive.com/entertainment/2026/12/bridgerton-sets-season-5-premiere-date-see-when-the-beloved-netflix-series-returns.html",
-      "source": "MassLive",
-      "state": "MA",
-      "date": "2026-12-31",
+      "id": "efc373d42625",
+      "title": "Trump signs bill to improve access to Katahdin Woods and Waters",
+      "summary": "A direct route from Millinocket would cut more than 20 miles off the drive to the national monument, but roads won\u2019t open overnight.",
+      "url": "https://www.pressherald.com/2027/01/01/trump-signs-bill-to-improve-access-to-katahdin-woods-and-waters/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2027-01-01",
       "category": "news",
-      "priority": "high",
+      "priority": "medium",
       "business_lines": [
         "highway"
       ]
     },
     {
-      "id": "90899f302f5d",
-      "title": "Vermont lawmakers prepare for tight budget pressures on healthcare in 2027",
-      "summary": "As the full impacts of federal decisions come to bear, lawmakers seek to balance the broad healthcare visions from the campaign trail with maintaining funding for what Medicaid already covers.\nRead the story on VTDigger here:  Vermont lawmakers prepare for tight budget pressures on healthcare in 20",
-      "url": "https://vtdigger.org/2026/12/28/vermont-lawmakers-prepare-for-tight-budget-pressures-on-healthcare-in-2027/",
-      "source": "VTDigger",
-      "state": "VT",
-      "date": "2026-12-28",
-      "category": "funding",
+      "id": "50cf5290bc0f",
+      "title": "With proposed changes to housing rules, Harpswell seeks to balance state law with local priorities",
+      "summary": "The Housing Committee is proposing changes to building ordinances that would remove some restrictions on accessory dwelling units but push all new construction further back from shorelines.",
+      "url": "https://www.pressherald.com/2026/12/31/with-proposed-changes-to-housing-rules-harpswell-seeks-to-balance-state-law-with-local-priorities/",
+      "source": "Portland Press Herald",
+      "state": "ME",
+      "date": "2026-12-31",
+      "category": "news",
+      "priority": "medium",
+      "business_lines": [
+        "highway"
+      ]
+    },
+    {
+      "id": "1d41f0d65c5b",
+      "title": "Woman Found Deceased After House Fire in Langdon",
+      "summary": "At 6:23 a.m., a 911 caller reported a structure fire on Mellish Road near Cheshire Turnpike with initial reports of entrapment.\nThe post Woman Found Deceased After House Fire in Langdon appeared first on InDepthNH.org.",
+      "url": "https://indepthnh.org/2026/12/31/woman-found-deceased-after-house-fire-in-langdon/",
+      "source": "InDepthNH",
+      "state": "NH",
+      "date": "2026-12-31",
+      "category": "news",
       "priority": "medium",
       "business_lines": [
         "highway"
@@ -24235,7 +24249,7 @@
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2026-12-31T18:19:49.831068",
+      "updated": "2027-01-01T18:36:22.782597",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24345,24 +24359,24 @@
       }
     },
     "housing_permits": {
-      "score": 6.5,
-      "trend": "stable",
-      "action": "Monitor trends",
-      "raw": 15000,
-      "raw_display": "15,000 units/mo",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-31T18:19:49.831068"
+      "score": 9.7,
+      "trend": "up",
+      "action": "Ready-mix expansion opportunity",
+      "raw": 9300.8193720902,
+      "raw_display": "9,301 units/mo",
+      "yoy_change": 23.4,
+      "source": "FRED API",
+      "updated": "2027-01-01T18:36:22.782597"
     },
     "construction_spending": {
-      "score": 5.0,
-      "trend": "stable",
+      "score": 5.6,
+      "trend": "up",
       "action": "Selective investment",
-      "raw": 143000,
-      "raw_display": "$143.0B SAAR",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-31T18:19:49.831068"
+      "raw": 149970.0,
+      "raw_display": "$150.0B SAAR",
+      "yoy_change": 4.2,
+      "source": "FRED API",
+      "updated": "2027-01-01T18:36:22.782597"
     },
     "migration": {
       "score": 5.0,
@@ -24372,17 +24386,17 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2026-12-31T18:19:49.831068"
+      "updated": "2027-01-01T18:36:22.782597"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 875000,
-      "raw_display": "875K workers",
-      "yoy_change": 0.0,
-      "source": "fallback",
-      "updated": "2026-12-31T18:19:49.831068"
+      "raw": 997499.9999999999,
+      "raw_display": "997K workers",
+      "yoy_change": -0.2,
+      "source": "FRED API",
+      "updated": "2027-01-01T18:36:22.782597"
     },
     "input_cost": {
       "score": 9.5,
@@ -24399,29 +24413,29 @@
         "score": 8.8,
         "weight": "40%"
       },
-      "source": "historical data",
-      "updated": "2026-12-31T18:19:49.831068"
+      "source": "EIA API (Gas + Diesel)",
+      "updated": "2027-01-01T18:36:22.782597"
     },
     "infrastructure_funding": {
-      "score": 8.9,
+      "score": 8.7,
       "trend": "up",
       "action": "Major expansion",
-      "raw": 7000000000,
-      "raw_display": "$7.0B",
+      "raw": 6800000000,
+      "raw_display": "$6.8B",
       "source": "IIJA hardcoded",
-      "updated": "2026-12-31T18:19:49.831068"
+      "updated": "2027-01-01T18:36:22.782597"
     },
-    "overall_score": 7.3,
-    "overall_status": "stable",
+    "overall_score": 7.9,
+    "overall_status": "growth",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "fallback",
-      "construction_spending": "fallback",
+      "housing_permits": "FRED API",
+      "construction_spending": "FRED API",
       "migration": "Census API",
-      "construction_employment": "fallback",
-      "input_cost": "historical data",
+      "construction_employment": "FRED API",
+      "input_cost": "EIA API (Gas + Diesel)",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2026-12-31T18:19:49.831068"
+    "calculated_at": "2027-01-01T18:36:22.782597"
   }
 }

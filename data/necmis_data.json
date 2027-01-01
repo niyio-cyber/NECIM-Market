@@ -1,7 +1,7 @@
 {
-  "generated": "2027-01-01T18:37:27.831152Z",
+  "generated": "2027-01-01T18:40:39.101407Z",
   "summary": {
-    "total_opportunities": 1170,
+    "total_opportunities": 1168,
     "total_value_low": 10119560641,
     "total_value_high": 14503131073,
     "forward_pipeline": 5815634470.0,
@@ -9,7 +9,7 @@
     "pipeline_yoy_pct": -39.9,
     "by_state": {
       "VT": 41,
-      "NH": 4,
+      "NH": 2,
       "ME": 170,
       "MA": 599,
       "NY": 1,
@@ -18,7 +18,7 @@
       "PA": 8
     },
     "by_category": {
-      "dot_letting": 1170,
+      "dot_letting": 1168,
       "news": 3,
       "funding": 0
     },
@@ -42,7 +42,7 @@
           "value": 5668046584
         },
         "Pavement": {
-          "count": 701,
+          "count": 699,
           "value": 3070042217
         },
         "Safety": {
@@ -122,7 +122,7 @@
           "value": 0
         },
         "NH": {
-          "count": 3,
+          "count": 1,
           "value": 0
         },
         "ME": {
@@ -175,7 +175,7 @@
             "value": 0
           },
           "Pavement": {
-            "count": 3,
+            "count": 1,
             "value": 0
           },
           "Safety": {
@@ -16099,58 +16099,20 @@
       ]
     },
     {
-      "id": "b96156c7035b",
+      "id": "2bd36bd2d6e8",
       "state": "NH",
       "project_id": null,
-      "description": "Manchester Bids: 2600063 Water Works: High Service Distribution System Evaluation and Storage Alternatives AnalysisQuestions:mlee2@manchesternh.gov RFP RFP Due: 01/14/2027By 2:00PM Addendum 1 ",
+      "description": "NHDOT Bid Schedule - Visit portal for current lettings",
       "cost_low": null,
       "cost_high": null,
-      "cost_display": "See Bid Docs",
+      "cost_display": "See Portal",
       "ad_date": null,
       "let_date": null,
-      "project_type": "Pavement",
-      "location": "Manchester Bids",
+      "project_type": null,
+      "location": null,
       "district": null,
-      "url": "https://www.manchesternh.gov/Departments/Purchasing/Bid-Opportunities-and-Results",
-      "source": "Manchester Bids Municipal",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "7f012ea5af37",
-      "state": "NH",
-      "project_id": null,
-      "description": "Manchester Bids: 2600069 Water Works: RFQ FOR COHAS PUMP STATION & LAKE MASSABESIC WTP UPGRADESQuestions: jbouvier@manchesternh.gov. RFQ RFQ Due: 12/17/2026By 2:00PM ",
-      "cost_low": null,
-      "cost_high": null,
-      "cost_display": "See Bid Docs",
-      "ad_date": null,
-      "let_date": null,
-      "project_type": "Pavement",
-      "location": "Manchester Bids",
-      "district": null,
-      "url": "https://www.manchesternh.gov/Departments/Purchasing/Bid-Opportunities-and-Results",
-      "source": "Manchester Bids Municipal",
-      "business_lines": [
-        "highway"
-      ]
-    },
-    {
-      "id": "49756317a0a2",
-      "state": "NH",
-      "project_id": null,
-      "description": "Manchester Bids: 2600073 Water Works: RFB Timber Harvesting FirepointQuestions: jmoneil@manchesternh.gov RFB RFB Due 1/6/27By 2:00pm ",
-      "cost_low": null,
-      "cost_high": null,
-      "cost_display": "See Bid Docs",
-      "ad_date": null,
-      "let_date": null,
-      "project_type": "Pavement",
-      "location": "Manchester Bids",
-      "district": null,
-      "url": "https://www.manchesternh.gov/Departments/Purchasing/Bid-Opportunities-and-Results",
-      "source": "Manchester Bids Municipal",
+      "url": "https://www.dot.nh.gov/doing-business-nhdot/contractors/invitation-bid",
+      "source": "NHDOT",
       "business_lines": [
         "highway"
       ]
@@ -24249,7 +24211,7 @@
       "raw": 9966680608.132011,
       "raw_display": "$9.97B",
       "source": "scraper_v2",
-      "updated": "2027-01-01T18:36:22.782597",
+      "updated": "2027-01-01T18:40:23.544485",
       "v2_details": {
         "raw_total": "$10.12B",
         "weighted_total": "$5.21B",
@@ -24359,24 +24321,24 @@
       }
     },
     "housing_permits": {
-      "score": 9.7,
-      "trend": "up",
-      "action": "Ready-mix expansion opportunity",
-      "raw": 9300.8193720902,
-      "raw_display": "9,301 units/mo",
-      "yoy_change": 23.4,
-      "source": "FRED API",
-      "updated": "2027-01-01T18:36:22.782597"
+      "score": 6.5,
+      "trend": "stable",
+      "action": "Monitor trends",
+      "raw": 15000,
+      "raw_display": "15,000 units/mo",
+      "yoy_change": 0.0,
+      "source": "fallback",
+      "updated": "2027-01-01T18:40:23.544485"
     },
     "construction_spending": {
-      "score": 5.6,
-      "trend": "up",
+      "score": 5.0,
+      "trend": "stable",
       "action": "Selective investment",
-      "raw": 149970.0,
-      "raw_display": "$150.0B SAAR",
-      "yoy_change": 4.2,
-      "source": "FRED API",
-      "updated": "2027-01-01T18:36:22.782597"
+      "raw": 143000,
+      "raw_display": "$143.0B SAAR",
+      "yoy_change": 0.0,
+      "source": "fallback",
+      "updated": "2027-01-01T18:40:23.544485"
     },
     "migration": {
       "score": 5.0,
@@ -24386,17 +24348,17 @@
       "raw_display": "47.7M people",
       "pct_change": -0.16,
       "source": "Census API",
-      "updated": "2027-01-01T18:36:22.782597"
+      "updated": "2027-01-01T18:40:23.544485"
     },
     "construction_employment": {
       "score": 5.0,
       "trend": "stable",
       "action": "Stable operations",
-      "raw": 997499.9999999999,
-      "raw_display": "997K workers",
-      "yoy_change": -0.2,
-      "source": "FRED API",
-      "updated": "2027-01-01T18:36:22.782597"
+      "raw": 875000,
+      "raw_display": "875K workers",
+      "yoy_change": 0.0,
+      "source": "fallback",
+      "updated": "2027-01-01T18:40:23.544485"
     },
     "input_cost": {
       "score": 9.5,
@@ -24413,8 +24375,8 @@
         "score": 8.8,
         "weight": "40%"
       },
-      "source": "EIA API (Gas + Diesel)",
-      "updated": "2027-01-01T18:36:22.782597"
+      "source": "historical data",
+      "updated": "2027-01-01T18:40:23.544485"
     },
     "infrastructure_funding": {
       "score": 8.7,
@@ -24423,19 +24385,19 @@
       "raw": 6800000000,
       "raw_display": "$6.8B",
       "source": "IIJA hardcoded",
-      "updated": "2027-01-01T18:36:22.782597"
+      "updated": "2027-01-01T18:40:23.544485"
     },
-    "overall_score": 7.9,
-    "overall_status": "growth",
+    "overall_score": 7.3,
+    "overall_status": "stable",
     "data_sources": {
       "dot_pipeline": "scraper_v2",
-      "housing_permits": "FRED API",
-      "construction_spending": "FRED API",
+      "housing_permits": "fallback",
+      "construction_spending": "fallback",
       "migration": "Census API",
-      "construction_employment": "FRED API",
-      "input_cost": "EIA API (Gas + Diesel)",
+      "construction_employment": "fallback",
+      "input_cost": "historical data",
       "infrastructure_funding": "IIJA hardcoded"
     },
-    "calculated_at": "2027-01-01T18:36:22.782597"
+    "calculated_at": "2027-01-01T18:40:23.544485"
   }
 }
